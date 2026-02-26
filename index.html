@@ -2,16 +2,47 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <style>
       @import "./src/style.css";
     </style>
-    <title>JSDev</title>
+    <title>Vendor Contacts</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <div id="app">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <h1 class="page-title">Contacts</h1>
+        </div>
+        <div class="toolbar-right">
+          <button id="new-row-btn" class="new-row-btn" title="Add new row">+</button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table id="line-items-table" class="line-items-table">
+          <thead>
+            <tr>
+              <th class="col-name">Name</th>
+              <th class="col-department">Department</th>
+              <th class="col-phone">Phone</th>
+              <th class="col-email">Email</th>
+              <th class="col-delete"></th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+          </tbody>
+        </table>
+        
+        <div id="empty-state" class="empty-state">
+          <p>No contacts to display</p>
+        </div>
+        
+        <div id="loading-state" class="loading-state">
+          <p>Loading contacts...</p>
+        </div>
+      </div>
+    </div>
 
     <script type="module">
       import "./src/index.js";
