@@ -1,0 +1,3942 @@
+[
+	{
+		"Abbreviation" : "GRIMCO",
+		"VendorName" : "Grimco\r\r",
+		"_ID" : "M5LI0A7WYFKQUA5WUB69GK"
+	},
+	{
+		"Abbreviation" : "XP",
+		"VendorName" : "Xpedx",
+		"_ID" : "M5LI0A7WYFKQUA76S4LBFX"
+	},
+	{
+		"Abbreviation" : "FP",
+		"VendorName" : "Frank Parsons Paper",
+		"_ID" : "M5LI0A7WYFKQUA8GPY0D9Q"
+	},
+	{
+		"Abbreviation" : "MC",
+		"VendorName" : "Millcraft",
+		"_ID" : "M5LI0A7WYFKQUA9QNRFF3J"
+	},
+	{
+		"Abbreviation" : "WESTERNSTATES",
+		"VendorName" : "Western States",
+		"_ID" : "M5LI0A7WYFKQUAB0LKUGXB"
+	},
+	{
+		"Abbreviation" : "ABD",
+		"VendorName" : "A.B. Dick",
+		"_ID" : "M5LI0A7WYFKQUAEUF13MEP"
+	},
+	{
+		"Abbreviation" : "AAA",
+		"VendorName" : "AAAToner",
+		"_ID" : "M5LI0A7WYFKQUAG4CUIO8I"
+	},
+	{
+		"Abbreviation" : "ABC",
+		"VendorName" : "ABC Ink",
+		"_ID" : "M5LI0A7WYFKQUAHEANXQ2A"
+	},
+	{
+		"Abbreviation" : "AS",
+		"VendorName" : "AbleStock",
+		"_ID" : "M5LI0A7WYFKQUAIO8HCRW3"
+	},
+	{
+		"Abbreviation" : "AB",
+		"VendorName" : "Ace Bindery",
+		"_ID" : "M5LI0A7WYFKQUAJY6ARTPV"
+	},
+	{
+		"Abbreviation" : "AP",
+		"VendorName" : "Action Packaging",
+		"_ID" : "M5LI0A7WYFKQUAL8446VJN"
+	},
+	{
+		"Abbreviation" : "-ADOBE",
+		"VendorName" : "Adobe",
+		"_ID" : "M5LI0A7WYFKQUAMI1XLXDG"
+	},
+	{
+		"Abbreviation" : "ASN",
+		"VendorName" : "Adobe Solutions Network",
+		"_ID" : "M5LI0A7WYFKQUANRZR0Z78"
+	},
+	{
+		"Abbreviation" : "ADA",
+		"VendorName" : "Adorama",
+		"_ID" : "M5LI0A7WYFKQUAP1XKG110"
+	},
+	{
+		"Abbreviation" : "ECO3",
+		"VendorName" : "AGFA/ECO3 Graphics",
+		"_ID" : "M5LI0A7WYFKQUAQBVDV2UT"
+	},
+	{
+		"Abbreviation" : "AL",
+		"VendorName" : "aladdincs@digitalriver.com",
+		"_ID" : "M5LI0A7WYFKQUARLT7A4OL"
+	},
+	{
+		"Abbreviation" : "ALPINEPACKAGING",
+		"VendorName" : "Alpine Packaging",
+		"_ID" : "M5LI0A7WYFKQUASVR0P6ID"
+	},
+	{
+		"Abbreviation" : "-AMAZON",
+		"VendorName" : "amazon.com",
+		"_ID" : "M5LI0A7WYFKQUAU5OU48C6"
+	},
+	{
+		"Abbreviation" : "AM",
+		"VendorName" : "ambrosia.com",
+		"_ID" : "M5LI0A7WYFKQUAVFMNJA5Y"
+	},
+	{
+		"Abbreviation" : "AMERICANPRINTCONSULTANTS(MIMAKI)",
+		"VendorName" : "American Print Consultants (Mimaki)",
+		"_ID" : "M5LI0A7WYFKQUAWPKGYBZQ"
+	},
+	{
+		"Abbreviation" : "APC",
+		"VendorName" : "APC",
+		"_ID" : "M5LI0A7WYFKQUAXZIADDTJ"
+	},
+	{
+		"Abbreviation" : "-APPLE",
+		"VendorName" : "Apple Computer",
+		"_ID" : "M5LI0A7WYFKQUAZ9G3SFNB"
+	},
+	{
+		"Abbreviation" : "ARP",
+		"VendorName" : "Arden Parts",
+		"_ID" : "M5LI0A7WYFKQUB0JDX7HH3"
+	},
+	{
+		"Abbreviation" : "ATI",
+		"VendorName" : "ATI Technologies",
+		"_ID" : "M5LI0A7WYFKQUB1TBQMJAW"
+	},
+	{
+		"Abbreviation" : "ACP",
+		"VendorName" : "Aves Clear Plastic",
+		"_ID" : "M5LI0A7WYFKQUB339K1L4O"
+	},
+	{
+		"Abbreviation" : "BRM",
+		"VendorName" : "B & R Moll",
+		"_ID" : "M5LI0A7WYFKQUB4D7DGMYG"
+	},
+	{
+		"Abbreviation" : "BF",
+		"VendorName" : "Baumfolder",
+		"_ID" : "M5LI0A7WYFKQUB5N56VOS9"
+	},
+	{
+		"Abbreviation" : "BPS",
+		"VendorName" : "Belco Packaging Systems",
+		"_ID" : "M5LI0A7WYFKQUB6X30AQM1"
+	},
+	{
+		"Abbreviation" : "-BESTBUY",
+		"VendorName" : "Best Buy",
+		"_ID" : "M5LI0A7WYFKQUB870TPSFT"
+	},
+	{
+		"Abbreviation" : "BLANKSUSA\r",
+		"VendorName" : "Blanks USA",
+		"_ID" : "M5LI0A7WYFKQUB9GYN4U9M"
+	},
+	{
+		"Abbreviation" : "BOMBICH",
+		"VendorName" : "Bombich",
+		"_ID" : "M5LI0A7WYFKQUBAQWGJW3E"
+	},
+	{
+		"Abbreviation" : "BOTTCHER",
+		"VendorName" : "Bottcher",
+		"_ID" : "M5LI0A7WYFKQUBC0U9YXX7"
+	},
+	{
+		"Abbreviation" : "BS",
+		"VendorName" : "Braden Sutphin",
+		"_ID" : "M5LI0A7WYFKQUBDAS3DZQZ"
+	},
+	{
+		"Abbreviation" : "BRIDGEPORTTECHNOLOGY",
+		"VendorName" : "Bridgeport Technology",
+		"_ID" : "M5LI0A7WYFKQUBEKPWT1KS"
+	},
+	{
+		"Abbreviation" : "BY",
+		"VendorName" : "Buy.com",
+		"_ID" : "M5LI0A7WYFKQUBFUNQ83EK"
+	},
+	{
+		"Abbreviation" : "BYD",
+		"VendorName" : "Buydig.com",
+		"_ID" : "M5LI0A7WYFKQUBH4LJN58C"
+	},
+	{
+		"Abbreviation" : "BYU",
+		"VendorName" : "BuyUptime.com",
+		"_ID" : "M5LI0A7WYFKQUBIEJD2725"
+	},
+	{
+		"Abbreviation" : "CCM",
+		"VendorName" : "C & C Mailing",
+		"_ID" : "M5LI0A7WYFKQUBJOH6H8VX"
+	},
+	{
+		"Abbreviation" : "CHD",
+		"VendorName" : "C & H Distributors",
+		"_ID" : "M5LI0A7WYFKQUBKYEZWAPP"
+	},
+	{
+		"Abbreviation" : "CDW",
+		"VendorName" : "CDW",
+		"_ID" : "M5LI0A7WYFKQUBM8CTBCJI"
+	},
+	{
+		"Abbreviation" : "CHE",
+		"VendorName" : "Cheswick, Inc.",
+		"_ID" : "M5LI0A7WYFKQUBNIAMQEDA"
+	},
+	{
+		"Abbreviation" : "CSI",
+		"VendorName" : "Chemical Solvents, Inc.",
+		"_ID" : "M5LI0A7WYFKQUBOS8G5G72"
+	},
+	{
+		"Abbreviation" : "CSO",
+		"VendorName" : "Clearance Software Outlet",
+		"_ID" : "M5LI0A7WYFKQUBQ269KI0V"
+	},
+	{
+		"Abbreviation" : "COLOR24",
+		"VendorName" : "color24",
+		"_ID" : "M5LI0A7WYFKQUBRC42ZJUN"
+	},
+	{
+		"Abbreviation" : "C4S",
+		"VendorName" : "Computers4Sure",
+		"_ID" : "M5LI0A7WYFKQUBSM1WELOF"
+	},
+	{
+		"Abbreviation" : "CS",
+		"VendorName" : "Computer Skins",
+		"_ID" : "M5LI0A7WYFKQUBTVZPTNI8"
+	},
+	{
+		"Abbreviation" : "CSA",
+		"VendorName" : "Computer Supplies of America",
+		"_ID" : "M5LI0A7WYFKQUBV5XJ8PC0"
+	},
+	{
+		"Abbreviation" : "COM",
+		"VendorName" : "Comstock",
+		"_ID" : "M5LI0A7WYFKQUBWFVCNR5S"
+	},
+	{
+		"Abbreviation" : "COR",
+		"VendorName" : "Corbis",
+		"_ID" : "M5LI0A7WYFKQUBXPT62SZL"
+	},
+	{
+		"Abbreviation" : "-CRANSTONIT",
+		"VendorName" : "Cranston IT",
+		"_ID" : "M5LI0A7WYFKQUBYZQZHUTD"
+	},
+	{
+		"Abbreviation" : "CP",
+		"VendorName" : "CrashPlan",
+		"_ID" : "M5LI0A7WYFKQUC09OSWWN5"
+	},
+	{
+		"Abbreviation" : "CF",
+		"VendorName" : "Creative Force Inc.",
+		"_ID" : "M5LI0A7WYFKQUC1JMMBYGY"
+	},
+	{
+		"Abbreviation" : "CRE",
+		"VendorName" : "Creo",
+		"_ID" : "M5LI0A7WYFKQUC2TKFR0AQ"
+	},
+	{
+		"Abbreviation" : "DC",
+		"VendorName" : "Dell Computer",
+		"_ID" : "M5LI0A7WYFKQUC43I9624J"
+	},
+	{
+		"Abbreviation" : "DR",
+		"VendorName" : "Diamond Roller",
+		"_ID" : "M5LI0A7WYFKQUC5DG2L3YB"
+	},
+	{
+		"Abbreviation" : "DMS",
+		"VendorName" : "Dick Moll & Sons",
+		"_ID" : "M5LI0A7WYFKQUC6NDW05S3"
+	},
+	{
+		"Abbreviation" : "DIG",
+		"VendorName" : "Digicomp",
+		"_ID" : "M5LI0A7WYFKQUC7XBPF7LW"
+	},
+	{
+		"Abbreviation" : "-DISCOUNTLABELS",
+		"VendorName" : "Discount Labels",
+		"_ID" : "M5LI0A7WYFKQUC979IU9FO"
+	},
+	{
+		"Abbreviation" : "DPD",
+		"VendorName" : "DPD Computer Center",
+		"_ID" : "M5LI0A7WYFKQUCAH7C9B9H"
+	},
+	{
+		"Abbreviation" : "-DREAMSTIME",
+		"VendorName" : "Dreamstime",
+		"_ID" : "M5LI0A7WYFKQUCBR55OD39"
+	},
+	{
+		"Abbreviation" : "DYN",
+		"VendorName" : "Dynagram",
+		"_ID" : "M5LI0A7WYFKQUCD12Z3EX1"
+	},
+	{
+		"Abbreviation" : "EDT",
+		"VendorName" : "Frank Parsons Paper\r",
+		"_ID" : "M5LI0A7WYFKQUCEB0SIGQU"
+	},
+	{
+		"Abbreviation" : "EFI",
+		"VendorName" : "efi",
+		"_ID" : "M5LI0A7WYFKQUCFKYLXIKM"
+	},
+	{
+		"Abbreviation" : "ELK",
+		"VendorName" : "Elkalub",
+		"_ID" : "M5LI0A7WYFKQUCGUWFCKEE"
+	},
+	{
+		"Abbreviation" : "EGA",
+		"VendorName" : "Eltosch Grafix America, Inc.",
+		"_ID" : "M5LI0A7WYFKQUCI4U8RM87"
+	},
+	{
+		"Abbreviation" : "EC",
+		"VendorName" : "Equipco/Burns Equipment",
+		"_ID" : "M5LI0A7WYFKQUCJES26O1Z"
+	},
+	{
+		"Abbreviation" : "ESB",
+		"VendorName" : "ESBuy.com",
+		"_ID" : "M5LI0A7WYFKQUCKOPVLPVR"
+	},
+	{
+		"Abbreviation" : "-EXTENSIS",
+		"VendorName" : "Extensis",
+		"_ID" : "M5LI0A7WYFKQUCLYNP0RPK"
+	},
+	{
+		"Abbreviation" : "FC",
+		"VendorName" : "fonts.com",
+		"_ID" : "M5LI0A7WYFKQUCN8LIFTJC"
+	},
+	{
+		"Abbreviation" : "-FORDBUSINESS",
+		"VendorName" : "Ford Business Machines",
+		"_ID" : "M5LI0A7WYFKQUCOIJBUVD4"
+	},
+	{
+		"Abbreviation" : "-GERichards",
+		"VendorName" : "G.E. Richards",
+		"_ID" : "M5LI0A7WYFKQUCPSH59X6X"
+	},
+	{
+		"Abbreviation" : "GATF",
+		"VendorName" : "GATF",
+		"_ID" : "M5LI0A7WYFKQUCR2EYOZ0P"
+	},
+	{
+		"Abbreviation" : "-GBC",
+		"VendorName" : "GBC",
+		"_ID" : "M5LI0A7WYFKQUCSCCS40UH"
+	},
+	{
+		"Abbreviation" : "GI",
+		"VendorName" : "Getty Images",
+		"_ID" : "M5LI0A7WYFKQUCTMALJ2OA"
+	},
+	{
+		"Abbreviation" : "GT",
+		"VendorName" : "Global Teck",
+		"_ID" : "M5LI0A7WYFKQUCUW8EY4I2"
+	},
+	{
+		"Abbreviation" : "-GLOBAL",
+		"VendorName" : "Global Industrial",
+		"_ID" : "M5LI0A7WYFKQUCW668D6BV"
+	},
+	{
+		"Abbreviation" : "GMS",
+		"VendorName" : "GMSupplies.com",
+		"_ID" : "M5LI0A7WYFKQUCXG41S85N"
+	},
+	{
+		"Abbreviation" : "GD",
+		"VendorName" : "GoDaddy.com",
+		"_ID" : "M5LI0A7WYFKQUCYQ1V79ZG"
+	},
+	{
+		"Abbreviation" : "-GOES",
+		"VendorName" : "Goes",
+		"_ID" : "M5LI0A7WYFKQUCZZZOMBT8"
+	},
+	{
+		"Abbreviation" : "-GRAPHCOLINE",
+		"VendorName" : "Graphco Line",
+		"_ID" : "M5LI0A7WYFKQUD19XI1DN0"
+	},
+	{
+		"Abbreviation" : "GG",
+		"VendorName" : "Graphic Global",
+		"_ID" : "M5LI0A7WYFKQUD2JVBGFGT"
+	},
+	{
+		"Abbreviation" : "GOS",
+		"VendorName" : "Graphic Oriented Services",
+		"_ID" : "M5LI0A7WYFKQUD3TT4VHAL"
+	},
+	{
+		"Abbreviation" : "GU",
+		"VendorName" : "Guckerts",
+		"_ID" : "M5LI0A7WYFKQUD53QYAJ4E"
+	},
+	{
+		"Abbreviation" : "-HEETERPRINTING",
+		"VendorName" : "Heeter Printing",
+		"_ID" : "M5LI0A7WYFKQUD6DORPKY6"
+	},
+	{
+		"Abbreviation" : "-HEIDELBERG",
+		"VendorName" : "Heidelberg USA, Inc.",
+		"_ID" : "M5LI0A7WYFKQUD7NML4MRY"
+	},
+	{
+		"Abbreviation" : "HERRMANNPRINTING",
+		"VendorName" : "Herrmann Printing",
+		"_ID" : "M5LI0A7WYFKQUD8XKEJOLR"
+	},
+	{
+		"Abbreviation" : "HD",
+		"VendorName" : "Home Depot",
+		"_ID" : "M5LI0A7WYFKQUDA7I7YQFJ"
+	},
+	{
+		"Abbreviation" : "HBI",
+		"VendorName" : "Hoster Bindery, Inc.",
+		"_ID" : "M5LI0A7WYFKQUDBHG1DS9B"
+	},
+	{
+		"Abbreviation" : "-HUBERGROUP",
+		"VendorName" : "Hostmann-Steinberg/Huber Group",
+		"_ID" : "M5LI0A7WYFKQUDCRDUSU34"
+	},
+	{
+		"Abbreviation" : "HP",
+		"VendorName" : "hp.com",
+		"_ID" : "M5LI0A7WYFKQUDE1BO7VWW"
+	},
+	{
+		"Abbreviation" : "INK",
+		"VendorName" : "Inc.Jet",
+		"_ID" : "M5LI0A7WYFKQUDFB9HMXQO"
+	},
+	{
+		"Abbreviation" : "IG",
+		"VendorName" : "Independent Graphic Services, Inc.",
+		"_ID" : "M5LI0A7WYFKQUDGL7B1ZKH"
+	},
+	{
+		"Abbreviation" : "-ISTOCKPHOTO",
+		"VendorName" : "istockphoto.com",
+		"_ID" : "M5LI0A7WYFKQUDHV54H1E9"
+	},
+	{
+		"Abbreviation" : "IA",
+		"VendorName" : "itsapparent.com",
+		"_ID" : "M5LI0A7WYFKQUDJ52XW381"
+	},
+	{
+		"Abbreviation" : "-JACKSONMARKINGPRODUCTS",
+		"VendorName" : "Jackson Marking Products",
+		"_ID" : "M5LI0A7WYFKQUDKF0RB51U"
+	},
+	{
+		"Abbreviation" : "JS",
+		"VendorName" : "Janitors Supply",
+		"_ID" : "M5LI0A7WYFKQUDLOYKQ6VM"
+	},
+	{
+		"Abbreviation" : "KG",
+		"VendorName" : "Kagi",
+		"_ID" : "M5LI0A7WYFKQUDMYWE58PE"
+	},
+	{
+		"Abbreviation" : "KO",
+		"VendorName" : "Keystone Office",
+		"_ID" : "M5LI0A7WYFKQUDO8U7KAJ7"
+	},
+	{
+		"Abbreviation" : "KM",
+		"VendorName" : "Kohl & Madden",
+		"_ID" : "M5LI0A7WYFKQUDPIS0ZCCZ"
+	},
+	{
+		"Abbreviation" : "LSS",
+		"VendorName" : "Lab Safety Supply",
+		"_ID" : "M5LI0A7WYFKQUDQSPUEE6S"
+	},
+	{
+		"Abbreviation" : "LC",
+		"VendorName" : "Lee's Company",
+		"_ID" : "M5LI0A7WYFKQUDS2NNTG0K"
+	},
+	{
+		"Abbreviation" : "-LETTERPRESSSHOPPE",
+		"VendorName" : "Letterpress",
+		"_ID" : "M5LI0A7WYFKQUDTCLH8HUC"
+	},
+	{
+		"Abbreviation" : "LT",
+		"VendorName" : "Linotype",
+		"_ID" : "M5LI0A7WYFKQUDUMJANJO5"
+	},
+	{
+		"Abbreviation" : "LTC",
+		"VendorName" : "LTC Paper",
+		"_ID" : "M5LI0A7WYFKQUDVWH42LHX"
+	},
+	{
+		"Abbreviation" : "MW",
+		"VendorName" : "Macwarehouse.com",
+		"_ID" : "M5LI0A7WYFKQUDX6EXHNBP"
+	},
+	{
+		"Abbreviation" : "MS",
+		"VendorName" : "Mailing Specialists",
+		"_ID" : "M5LI0A7WYFKQUDYGCQWP5I"
+	},
+	{
+		"Abbreviation" : "MM",
+		"VendorName" : "MacMall",
+		"_ID" : "M5LI0A7WYFKQUDZQAKBQZB"
+	},
+	{
+		"Abbreviation" : "MAT",
+		"VendorName" : "macofalltrades",
+		"_ID" : "M5LI0A7WYFKQUE108DQST3"
+	},
+	{
+		"Abbreviation" : "MZ",
+		"VendorName" : "macZone",
+		"_ID" : "M5LI0A7WYFKQUE2A675UMV"
+	},
+	{
+		"Abbreviation" : "MMS",
+		"VendorName" : "Mail Merry Systems Inc",
+		"_ID" : "M5LI0A7WYFKQUE3K40KWGO"
+	},
+	{
+		"Abbreviation" : "MRI",
+		"VendorName" : "Mail Right Inc",
+		"_ID" : "M5LI0A7WYFKQUE4U1TZYAG"
+	},
+	{
+		"Abbreviation" : "MR",
+		"VendorName" : "Man Roland",
+		"_ID" : "M5LI0A7WYFKQUE63ZNF048"
+	},
+	{
+		"Abbreviation" : "-MARKZWARE",
+		"VendorName" : "Markzware",
+		"_ID" : "M5LI0A7WYFKQUE7DXGU1Y1"
+	},
+	{
+		"Abbreviation" : "MPS",
+		"VendorName" : "Max Press Services",
+		"_ID" : "M5LI0A7WYFKQUE8NVA93RT"
+	},
+	{
+		"Abbreviation" : "-MCAFEE",
+		"VendorName" : "McAfee",
+		"_ID" : "M5LI0A7WYFKQUE9XT3O5LL"
+	},
+	{
+		"Abbreviation" : "MG",
+		"VendorName" : "Megamacs.com",
+		"_ID" : "M5LI0A7WYFKQUEB7QX37FE"
+	},
+	{
+		"Abbreviation" : "MT",
+		"VendorName" : "MegaToners.com",
+		"_ID" : "M5LI0A7WYFKQUECHOQI996"
+	},
+	{
+		"Abbreviation" : "MX",
+		"VendorName" : "NPVideo",
+		"_ID" : "M5LI0A7WYFKQUEDRMJXB2Z"
+	},
+	{
+		"Abbreviation" : "ML",
+		"VendorName" : "Meritline.com",
+		"_ID" : "M5LI0A7WYFKQUEF1KDCCWR"
+	},
+	{
+		"Abbreviation" : "-MICROSOFT",
+		"VendorName" : "Microsoft",
+		"_ID" : "M5LI0A7WYFKQUEGBI6REQK"
+	},
+	{
+		"Abbreviation" : "ML",
+		"VendorName" : "Midlan",
+		"_ID" : "M5LI0A7WYFKQUEHLG06GKC"
+	},
+	{
+		"Abbreviation" : "-MONOPRICE",
+		"VendorName" : "MonoPrice.com",
+		"_ID" : "M5LI0A7WYFKQUEIVDTLIE4"
+	},
+	{
+		"Abbreviation" : "MN",
+		"VendorName" : "Monster.com",
+		"_ID" : "M5LI0A7WYFKQUEK5BN0K7W"
+	},
+	{
+		"Abbreviation" : "MSD",
+		"VendorName" : "Morrison SoftDesign",
+		"_ID" : "M5LI0A7WYFKQUELF9GFM1P"
+	},
+	{
+		"Abbreviation" : "MZ",
+		"VendorName" : "mozy.com",
+		"_ID" : "M5LI0A7WYFKQUEMP79UNVH"
+	},
+	{
+		"Abbreviation" : "MMP",
+		"VendorName" : "MR Marking Products",
+		"_ID" : "M5LI0A7WYFKQUENZ539PP9"
+	},
+	{
+		"Abbreviation" : "NP",
+		"VendorName" : "Neopost",
+		"_ID" : "M5LI0A7WYFKQUEP92WORJ2"
+	},
+	{
+		"Abbreviation" : "-NETWORKSOLUTIONS",
+		"VendorName" : "Network Solutions",
+		"_ID" : "M5LI0A7WYFKQUEQJ0Q3TCU"
+	},
+	{
+		"Abbreviation" : "NE",
+		"VendorName" : "Newegg.com",
+		"_ID" : "M5LI0A7WYFKQUERSYJIV6N"
+	},
+	{
+		"Abbreviation" : "NM",
+		"VendorName" : "Northern Machine",
+		"_ID" : "M5LI0A7WYFKQUET2WCXX0F"
+	},
+	{
+		"Abbreviation" : "NPV",
+		"VendorName" : "NPVideo",
+		"_ID" : "M5LI0A7WYFKQUEUCU6CYU7"
+	},
+	{
+		"Abbreviation" : "OCE",
+		"VendorName" : "Oce'",
+		"_ID" : "M5LI0A7WYFKQUEVMRZS0O0"
+	},
+	{
+		"Abbreviation" : "OM",
+		"VendorName" : "Office Max",
+		"_ID" : "M5LI0A7WYFKQUEWWPT72HS"
+	},
+	{
+		"Abbreviation" : "OWC",
+		"VendorName" : "Other World Computing",
+		"_ID" : "M5LI0A7WYFKQUEY6NMM4BK"
+	},
+	{
+		"Abbreviation" : "OP",
+		"VendorName" : "Outpost.com",
+		"_ID" : "M5LI0A7WYFKQUEZGLG165D"
+	},
+	{
+		"Abbreviation" : "PCG",
+		"VendorName" : "Pacesetter Graphics",
+		"_ID" : "M5LI0A7WYFKQUF0QJ9G7Z5"
+	},
+	{
+		"Abbreviation" : "PS",
+		"VendorName" : "Palm Software",
+		"_ID" : "M5LI0A7WYFKQUF20H2V9SX"
+	},
+	{
+		"Abbreviation" : "PARAGONPRINTSYSTEMS",
+		"VendorName" : "Paragon Print Systems",
+		"_ID" : "M5LI0A7WYFKQUF3AEWABMQ"
+	},
+	{
+		"Abbreviation" : "PP",
+		"VendorName" : "PayPal",
+		"_ID" : "M5LI0A7WYFKQUF4KCPPDGI"
+	},
+	{
+		"Abbreviation" : "PCC",
+		"VendorName" : "PC Connection",
+		"_ID" : "M5LI0A7WYFKQUF5UAJ4FAA"
+	},
+	{
+		"Abbreviation" : "PCM",
+		"VendorName" : "PC Mall",
+		"_ID" : "M5LI0A7WYFKQUF748CJH43"
+	},
+	{
+		"Abbreviation" : "PCR",
+		"VendorName" : "pcRUSH",
+		"_ID" : "M5LI0A7WYFKQUF8E65YIXV"
+	},
+	{
+		"Abbreviation" : "PM",
+		"VendorName" : "Pitman",
+		"_ID" : "M5LI0A7WYFKQUF9O3ZDKRN"
+	},
+	{
+		"Abbreviation" : "-PITNEYBOWES",
+		"VendorName" : "Pitney Bowes",
+		"_ID" : "M5LI0A7WYFKQUFAY1SSMLG"
+	},
+	{
+		"Abbreviation" : "-Pittsburgh Binding",
+		"VendorName" : "Pittsburgh Binding, Inc.",
+		"_ID" : "M5LI0A7WYFKQUFC7ZM7OF8"
+	},
+	{
+		"Abbreviation" : "PB",
+		"VendorName" : "Pittsburgh Blade",
+		"_ID" : "M5LI0A7WYFKQUFDHXFMQ90"
+	},
+	{
+		"Abbreviation" : "PK",
+		"VendorName" : "Plastikoil",
+		"_ID" : "M5LI0A7WYFKQUFERV91S2T"
+	},
+	{
+		"Abbreviation" : "POS",
+		"VendorName" : "POSMicro",
+		"_ID" : "M5LI0A7WYFKQUFG1T2GTWL"
+	},
+	{
+		"Abbreviation" : "PT",
+		"VendorName" : "Presstek ",
+		"_ID" : "M5LI0A7WYFKQUFHBQVVVQE"
+	},
+	{
+		"Abbreviation" : "PRP",
+		"VendorName" : "Printer's Repair Parts",
+		"_ID" : "M5LI0A7WYFKQUFILOPAXK6"
+	},
+	{
+		"Abbreviation" : "-PRINTERSSERVICE",
+		"VendorName" : "Printers Service/Graphic Enterprises ",
+		"_ID" : "M5LI0A7WYFKQUFJVMIPZDY"
+	},
+	{
+		"Abbreviation" : "PIA",
+		"VendorName" : "Printing Industries of America",
+		"_ID" : "M5LI0A7WYFKQUFL5KC517R"
+	},
+	{
+		"Abbreviation" : "PPC",
+		"VendorName" : "printpal.com",
+		"_ID" : "M5LI0A7WYFKQUFMFI5K31J"
+	},
+	{
+		"Abbreviation" : "-PRINTSMITH",
+		"VendorName" : "PrintSmith",
+		"_ID" : "M5LI0A7WYFKQUFNPFYZ4VB"
+	},
+	{
+		"Abbreviation" : "PV",
+		"VendorName" : "Provantage.com",
+		"_ID" : "M5LI0A7WYFKQUFOZDSE6P4"
+	},
+	{
+		"Abbreviation" : "-PSI",
+		"VendorName" : "PSI",
+		"_ID" : "M5LI0A7WYFKQUFQ9BLT8IW"
+	},
+	{
+		"Abbreviation" : "QT",
+		"VendorName" : "QTech",
+		"_ID" : "M5LI0A7WYFKQUFRJ9F8ACO"
+	},
+	{
+		"Abbreviation" : "QX",
+		"VendorName" : "QuarkXpress Store",
+		"_ID" : "M5LI0A7WYFKQUFST78NC6H"
+	},
+	{
+		"Abbreviation" : "RS",
+		"VendorName" : "RadioShack",
+		"_ID" : "M5LI0A7WYFKQUFU3522E09"
+	},
+	{
+		"Abbreviation" : "-Raff Printing",
+		"VendorName" : "Raff Printing",
+		"_ID" : "M5LI0A7WYFKQUFVD2VHFU2"
+	},
+	{
+		"Abbreviation" : "RJ",
+		"VendorName" : "RamJet",
+		"_ID" : "M5LI0A7WYFKQUFWN0OWHNU"
+	},
+	{
+		"Abbreviation" : "RW",
+		"VendorName" : "Reed & Witting",
+		"_ID" : "M5LI0A7WYFKQUFXWYIBJHM"
+	},
+	{
+		"Abbreviation" : "RA",
+		"VendorName" : "Rex Art",
+		"_ID" : "M5LI0A7WYFKQUFZ6WBQLBF"
+	},
+	{
+		"Abbreviation" : "ROS",
+		"VendorName" : "Rosback",
+		"_ID" : "M5LI0A7WYFKQUG0GU55N57"
+	},
+	{
+		"Abbreviation" : "SOS",
+		"VendorName" : "Scratch Off Systems",
+		"_ID" : "M5LI0A7WYFKQUG1QRYKOYZ"
+	},
+	{
+		"Abbreviation" : "SC",
+		"VendorName" : "Secap",
+		"_ID" : "M5LI0A7WYFKQUG30PRZQSS"
+	},
+	{
+		"Abbreviation" : "SI",
+		"VendorName" : "Ship•It",
+		"_ID" : "M5LI0A7WYFKQUG4ANLESMK"
+	},
+	{
+		"Abbreviation" : "-SHUTTERSTOCK",
+		"VendorName" : "Shutterstock",
+		"_ID" : "M5LI0A7WYFKQUG5KLETUGC"
+	},
+	{
+		"Abbreviation" : "SBT",
+		"VendorName" : "Signs By Tomorrow",
+		"_ID" : "M5LI0A7WYFKQUG6UJ88WA5"
+	},
+	{
+		"Abbreviation" : "-SIGNWORLD",
+		"VendorName" : "Signworld",
+		"_ID" : "M5LI0A7WYFKQUG84H1NY3X"
+	},
+	{
+		"Abbreviation" : "SMS",
+		"VendorName" : "AbleStock",
+		"_ID" : "M5LI0A7WYFKQUG9EEV2ZXP"
+	},
+	{
+		"Abbreviation" : "SM",
+		"VendorName" : "SmithMicro",
+		"_ID" : "M5LI0A7WYFKQUGAOCOI1RI"
+	},
+	{
+		"Abbreviation" : "ST",
+		"VendorName" : "Softobe.com",
+		"_ID" : "M5LI0A7WYFKQUGBYAHX3LA"
+	},
+	{
+		"Abbreviation" : "STM",
+		"VendorName" : "SoftwareMedia.com",
+		"_ID" : "M5LI0A7WYFKQUGD88BC5F2"
+	},
+	{
+		"Abbreviation" : "SPIELASSOCIATES",
+		"VendorName" : "Spiel Associates",
+		"_ID" : "M5LI0A7WYFKQUGEI64R78V"
+	},
+	{
+		"Abbreviation" : "SBC",
+		"VendorName" : "",
+		"_ID" : "M5LI0A7WYFKQUGFS3Y692N"
+	},
+	{
+		"Abbreviation" : "SM",
+		"VendorName" : "Standard Matting",
+		"_ID" : "M5LI0A7WYFKQUGH21RLAWF"
+	},
+	{
+		"Abbreviation" : "SX",
+		"VendorName" : "StockXpert",
+		"_ID" : "M5LI0A7WYFKQUGIBZL0CQ8"
+	},
+	{
+		"Abbreviation" : "SC",
+		"VendorName" : "SunChemical",
+		"_ID" : "M5LI0A7WYFKQUGJLXEFEK0"
+	},
+	{
+		"Abbreviation" : "SMS",
+		"VendorName" : "Supermediastore.com",
+		"_ID" : "M5LI0A7WYFKQUGKVV7UGDT"
+	},
+	{
+		"Abbreviation" : "SO",
+		"VendorName" : "Supply One",
+		"_ID" : "M5LI0A7WYFKQUGM5T19I7L"
+	},
+	{
+		"Abbreviation" : "SYM",
+		"VendorName" : "Symantec",
+		"_ID" : "M5LI0A7WYFKQUGNFQUOK1D"
+	},
+	{
+		"Abbreviation" : "-TELECOMCREATIONS",
+		"VendorName" : "Telecom Creations",
+		"_ID" : "M5LI0A7WYFKQUGOPOO3LV6"
+	},
+	{
+		"Abbreviation" : "TN",
+		"VendorName" : "TheNerds.net",
+		"_ID" : "M5LI0A7WYFKQUGPZMHINOY"
+	},
+	{
+		"Abbreviation" : "TSD",
+		"VendorName" : "Tri State Dunbar",
+		"_ID" : "M5LI0A7WYFKQUGR9KAXPIQ"
+	},
+	{
+		"Abbreviation" : "-TRODAT",
+		"VendorName" : "Trodat USA",
+		"_ID" : "M5LI0A7WYFKQUGSJI4CRCJ"
+	},
+	{
+		"Abbreviation" : "-ULINE",
+		"VendorName" : "Uline",
+		"_ID" : "M5LI0A7WYFKQUGTTFXRT6B"
+	},
+	{
+		"Abbreviation" : "UM",
+		"VendorName" : "UMAX",
+		"_ID" : "M5LI0A7WYFKQUGV3DR6V03"
+	},
+	{
+		"Abbreviation" : "US",
+		"VendorName" : "United Stationers",
+		"_ID" : "M5LI0A7WYFKQUGWDBKLWTW"
+	},
+	{
+		"Abbreviation" : "-UPDATE",
+		"VendorName" : "UpDate LTD",
+		"_ID" : "M5LI0A7WYFKQUGYX77G0HG"
+	},
+	{
+		"Abbreviation" : "USC",
+		"VendorName" : "US Cutter",
+		"_ID" : "M5LI0A7WYFKQUH0750V2B9"
+	},
+	{
+		"Abbreviation" : "-USI",
+		"VendorName" : "USI",
+		"_ID" : "M5LI0A7WYFKQUH1H2UA452"
+	},
+	{
+		"Abbreviation" : "-UNITEDSTATESPOSTALSERVICE",
+		"VendorName" : "United States Postal Service",
+		"_ID" : "M5LI0A7WYFKQUH2R0NP5YU"
+	},
+	{
+		"Abbreviation" : "VS",
+		"VendorName" : "Vio Software",
+		"_ID" : "M5LI0A7WYFKQUH40YH47SM"
+	},
+	{
+		"Abbreviation" : "VC",
+		"VendorName" : "Vita-Charge",
+		"_ID" : "M5LI0A7WYFKQUH5AWAJ9MF"
+	},
+	{
+		"Abbreviation" : "-WALMART",
+		"VendorName" : "Walmart",
+		"_ID" : "M5LI0A7WYFKQUH6KU3YBG7"
+	},
+	{
+		"Abbreviation" : "WCC",
+		"VendorName" : "Westmoreland Community College",
+		"_ID" : "M5LI0A7WYFKQUH94PQSF3S"
+	},
+	{
+		"Abbreviation" : "WE",
+		"VendorName" : "Wingard Equipment Co.",
+		"_ID" : "M5LI0A7WYFKQUHAENK7GXK"
+	},
+	{
+		"Abbreviation" : "XR",
+		"VendorName" : "X-Rite",
+		"_ID" : "M5LI0A7WYFKQUHBOLDMIRC"
+	},
+	{
+		"Abbreviation" : "ZP",
+		"VendorName" : "Zep",
+		"_ID" : "M5LI0A7WYFKQUHCYJ71KL5"
+	},
+	{
+		"Abbreviation" : "ZS",
+		"VendorName" : "ZipStorage",
+		"_ID" : "M5LI0A7WYFKQUHE8H0GMEX"
+	},
+	{
+		"Abbreviation" : "ZC",
+		"VendorName" : "Zones.com",
+		"_ID" : "M5LI0A7WYFKQUHFIETVO8P"
+	},
+	{
+		"Abbreviation" : "-LINDENMEYR",
+		"VendorName" : "Lindenmeyr",
+		"_ID" : "NUCVWY4RXEF7O9RMVACDZC"
+	},
+	{
+		"Abbreviation" : "VOC",
+		"VendorName" : "Veritiv",
+		"_ID" : "NUCVWY4RXEF7O9SWT3RG9Y"
+	},
+	{
+		"Abbreviation" : "-MARKANDY",
+		"VendorName" : "Mark Andy Print Products\rorders@markandy.com",
+		"_ID" : "NUCVWY4RXEF7O9U6QXE45S"
+	},
+	{
+		"Abbreviation" : "-WILDSIDENORTH",
+		"VendorName" : "Wildside North",
+		"_ID" : "NUCVWY4RXEF7O9VGOQTGGT"
+	},
+	{
+		"Abbreviation" : "-PACKEDGE",
+		"VendorName" : "Pack Edge Development",
+		"_ID" : "NUCVWY4RXEF7O9WQMKC72N"
+	},
+	{
+		"Abbreviation" : "-STAHLS",
+		"VendorName" : "Stahls",
+		"_ID" : "NUCVWY4RXEF7O9Y0KE1XZI"
+	},
+	{
+		"Abbreviation" : "TP",
+		"VendorName" : "Tapemaster",
+		"_ID" : "NUCVWY4RXEF7O9ZAI7QFLR"
+	},
+	{
+		"Abbreviation" : "-ONESTROKEINKS",
+		"VendorName" : "One Stroke Inks",
+		"_ID" : "NUCVWY4RXEF7OA0KG17I7V"
+	},
+	{
+		"Abbreviation" : "CC",
+		"VendorName" : "Crystal Concepts",
+		"_ID" : "NUCVWY7USG6G28XPBA62AC"
+	},
+	{
+		"Abbreviation" : "AB",
+		"VendorName" : "AlphaBroder",
+		"_ID" : "NUCVWY7USG6G28YZ93L4V3"
+	},
+	{
+		"Abbreviation" : "-ONESTOP",
+		"VendorName" : "One Stop",
+		"_ID" : "NUCVWY4RXEF7OA4E9HI89D"
+	},
+	{
+		"Abbreviation" : "-COPYCENTERPLUS",
+		"VendorName" : "Copy Center Plus",
+		"_ID" : "CZ389M7JK022F064L2IDKX"
+	},
+	{
+		"Abbreviation" : "HSI",
+		"VendorName" : "Heritage Sportswear, Inc",
+		"_ID" : "CZ389P2L8W02G4PLTLOBII"
+	},
+	{
+		"Abbreviation" : "-HORNINGPRINTING",
+		"VendorName" : "Horning Printing",
+		"_ID" : "CZ389P32YPFGLTZQLDSHJ6"
+	},
+	{
+		"Abbreviation" : "AMERICANADBAG",
+		"VendorName" : "American Ad Bag",
+		"_ID" : "CZ389M7JK022F09YEIT6G9"
+	},
+	{
+		"Abbreviation" : "STLOUISTAG",
+		"VendorName" : "St. Louis Tag Co.",
+		"_ID" : "CZ389P32YPFGLU2AH0N2Z8"
+	},
+	{
+		"Abbreviation" : "BAGMAKERS",
+		"VendorName" : "Bag Makers",
+		"_ID" : "CZ389M7JK022F0CIA5NFTL"
+	},
+	{
+		"Abbreviation" : "SM",
+		"VendorName" : "SanMar",
+		"_ID" : "CZ389P2L8W02G4VZIOT62D"
+	},
+	{
+		"Abbreviation" : "OTTOCAP",
+		"VendorName" : "Otto Cap",
+		"_ID" : "CZ389P2L8W02G4X9GI8FFD"
+	},
+	{
+		"Abbreviation" : "LB",
+		"VendorName" : "Logo Bear",
+		"_ID" : "CZ389M7JK022F0GC3LXWTN"
+	},
+	{
+		"Abbreviation" : "KC",
+		"VendorName" : "KC CAPS",
+		"_ID" : "CZ389P2L8W02G5139YOE8S"
+	},
+	{
+		"Abbreviation" : "TERVIS",
+		"VendorName" : "Tervis (Koozie Group)",
+		"_ID" : "CZ389M7JK022F0K5X2D5SQ"
+	},
+	{
+		"Abbreviation" : "PDU",
+		"VendorName" : "PDU CAT, Inc",
+		"_ID" : "CZ389P2L8W02G53N5LIX99"
+	},
+	{
+		"Abbreviation" : "MARCO",
+		"VendorName" : "Marco Awards Group",
+		"_ID" : "CZ389P2L8W02G54X3EXZ6U"
+	},
+	{
+		"Abbreviation" : "BIC",
+		"VendorName" : "BIC Graphic",
+		"_ID" : "CZ389M7JK022F0NZQINNGE"
+	},
+	{
+		"Abbreviation" : "-PRINTXCEL",
+		"VendorName" : "PrintXcel",
+		"_ID" : "3SKVOO4OJL9T6WDE9NG4BW"
+	},
+	{
+		"Abbreviation" : "GAL",
+		"VendorName" : "Galeton.com",
+		"_ID" : "NUCVWY4RXEF7OAQ38DXICL"
+	},
+	{
+		"Abbreviation" : "-Dash",
+		"VendorName" : "Dash Medical",
+		"_ID" : "NUCVWY4RXEF7OARD67CN9U"
+	},
+	{
+		"Abbreviation" : "-UNIFLEX",
+		"VendorName" : "Uniflex (S. Walter Packaging Corporation)",
+		"_ID" : "CZ389M7JK022F0T3HSE4XK"
+	},
+	{
+		"Abbreviation" : "ETS",
+		"VendorName" : "ETS Express Inc.",
+		"_ID" : "CZ389M7JK022F0UDFLTB96"
+	},
+	{
+		"Abbreviation" : "HUBPEN/HPG",
+		"VendorName" : "Hub Pen / HPG",
+		"_ID" : "CZ389M7JK022F0VNDF9W1Y"
+	},
+	{
+		"Abbreviation" : "-ARWARNER",
+		"VendorName" : "Arthur R. Warner Co.",
+		"_ID" : "CZ38A00K2JCOWNJAJOFUGH"
+	},
+	{
+		"Abbreviation" : "-SIGNS365",
+		"VendorName" : "Signs 365",
+		"_ID" : "CZ38A00K2JCOWNKKHHUXI6"
+	},
+	{
+		"Abbreviation" : "CLOTHPROMOTIONSPLUS",
+		"VendorName" : "Cloth Promotions Plus",
+		"_ID" : "CZ389M7JK022F0ZH6VJ918"
+	},
+	{
+		"Abbreviation" : "Northeastern Envelope Company",
+		"VendorName" : "Northeastern Envelope Co\r",
+		"_ID" : "CZ389P32YPFGLURT9DD3JB"
+	},
+	{
+		"Abbreviation" : "OSC",
+		"VendorName" : "Office supply.com",
+		"_ID" : "NUCVWY4RXEF7OB1KOQU8ME"
+	},
+	{
+		"Abbreviation" : "WBM",
+		"VendorName" : "W.B. Mason",
+		"_ID" : "CZ38A00K2JCOWNPO8RKZME"
+	},
+	{
+		"Abbreviation" : "-Envelopes",
+		"VendorName" : "Envelopes.com",
+		"_ID" : "NUCVWY4RXEF7OB44KDON44"
+	},
+	{
+		"Abbreviation" : "HCF",
+		"VendorName" : "Highland Computer Forms, Inc.",
+		"_ID" : "CZ389P2IMI7TDE7HVFM1G3"
+	},
+	{
+		"Abbreviation" : "CARLSONCRAFT",
+		"VendorName" : "Carlson Craft",
+		"_ID" : "CZ389P2IMI7TDE8RT913UR"
+	},
+	{
+		"Abbreviation" : "AFTERBURNER",
+		"VendorName" : "Afterburner FX",
+		"_ID" : "CZ389M7JK022F1DIIVDUA2"
+	},
+	{
+		"Abbreviation" : "AMERICAL",
+		"VendorName" : "AmeriCal, Inc",
+		"_ID" : "CZ389P32YPFGLV5ULD9GJH"
+	},
+	{
+		"Abbreviation" : "SHACHIHATA",
+		"VendorName" : "Shachihata X-Stamper",
+		"_ID" : "CZ389M7IEDNLG22Y52OINO"
+	},
+	{
+		"Abbreviation" : "LW",
+		"VendorName" : "Label Works",
+		"_ID" : "CZ389M7JK022F1HCCBP2WV"
+	},
+	{
+		"Abbreviation" : "EXPRESSABUTTON",
+		"VendorName" : "Express-a-Button",
+		"_ID" : "CZ389M7JK022F1IMA55SPX"
+	},
+	{
+		"Abbreviation" : "4OVER",
+		"VendorName" : "4-Over",
+		"_ID" : "CZ38A00K2JCOWO69GED99U"
+	},
+	{
+		"Abbreviation" : "FOXTAG&LABEL",
+		"VendorName" : "FOX Tag+Label",
+		"_ID" : "CZ389P32YPFGLVC8AGGPK4"
+	},
+	{
+		"Abbreviation" : "ENNISTAG&LABEL",
+		"VendorName" : "Ennis Tag and Label (Wolfe City, TX)",
+		"_ID" : "CZ389P32YPFGLVDI8A2KHN"
+	},
+	{
+		"Abbreviation" : "NAVITOR",
+		"VendorName" : "Navitor Inc",
+		"_ID" : "CZ389M7JK022F1NQ1F35G1"
+	},
+	{
+		"Abbreviation" : "ECHODGRAPHICS",
+		"VendorName" : "Echod Graphics",
+		"_ID" : "CZ38A00K2JCOWOBD7O93LF"
+	},
+	{
+		"Abbreviation" : "ROBINSONCUSTOMHOMES",
+		"VendorName" : "Robinson Custom Homes",
+		"_ID" : "CZ38A00K2JCOWOCN5HPSJH"
+	},
+	{
+		"Abbreviation" : "BUDGETCARDINC",
+		"VendorName" : "BudgetCard Inc.",
+		"_ID" : "CZ389P3DHERZ50DQSL9R0X"
+	},
+	{
+		"Abbreviation" : "TEKWELD",
+		"VendorName" : "Tekweld",
+		"_ID" : "CZ389M7JK022F1STSOTK35"
+	},
+	{
+		"Abbreviation" : "AUGUSTA\r",
+		"VendorName" : "Augusta Sportswear ",
+		"_ID" : "CZ389P3DHERZ50GAO852XT"
+	},
+	{
+		"Abbreviation" : "REGIONALRIBBON",
+		"VendorName" : "Regional Ribbon Co.",
+		"_ID" : "CZ389P3DHERZ50HKM1K4RV"
+	},
+	{
+		"Abbreviation" : "WOWLINE",
+		"VendorName" : "WOW Line",
+		"_ID" : "CZ389M7JK022F1XXJYJN34"
+	},
+	{
+		"Abbreviation" : "NATIONALTICKETCO",
+		"VendorName" : "National Ticket Co.",
+		"_ID" : "3SKVOO4OJL9T6XPVYQ7CGX"
+	},
+	{
+		"Abbreviation" : "THEMAGNETGROUP",
+		"VendorName" : "The Magnet Group",
+		"_ID" : "CZ389M7JK022F231B898OE"
+	},
+	{
+		"Abbreviation" : "See",
+		"VendorName" : "Seelse",
+		"_ID" : "CZ389M7JK022F24B91OR7S"
+	},
+	{
+		"Abbreviation" : "ENNISCUSTOM",
+		"VendorName" : "Ennis Custom (Chatham, VA)",
+		"_ID" : "CZ389P32YPFGLVWNBJNSPE"
+	},
+	{
+		"Abbreviation" : "SHINY",
+		"VendorName" : "Shiny America",
+		"_ID" : "CZ389M7IEDNLG2TQV94GEQ"
+	},
+	{
+		"Abbreviation" : "-CANONTONER",
+		"VendorName" : "Canon (TONER CARTRIDGES)",
+		"_ID" : "NUCVWY4RXEF7OC7OOQLX1J"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Essendant (**DO NOT USE**)",
+		"_ID" : "NUCVWY4RXEF7OC8YMK0ZNP"
+	},
+	{
+		"Abbreviation" : "Hi-G",
+		"VendorName" : "Hirsch Gift Inc. ",
+		"_ID" : "CZ389M7JK022F2AOY50PVX"
+	},
+	{
+		"Abbreviation" : "LE",
+		"VendorName" : "Lori's Embroidery",
+		"_ID" : "CZ389M7JK022F2BYVYG4Z5"
+	},
+	{
+		"Abbreviation" : "USMG",
+		"VendorName" : "US Manufacturing Group",
+		"_ID" : "CZ389M7JK022F2D8TRYO22"
+	},
+	{
+		"Abbreviation" : "MI",
+		"VendorName" : "Multilevel Impressions LLC.\r",
+		"_ID" : "CZ389P2IMI7TDFG5R24M8N"
+	},
+	{
+		"Abbreviation" : "FIN",
+		"VendorName" : "Finitura",
+		"_ID" : "NUCVWY4RXEF7OCHW7ABRTZ"
+	},
+	{
+		"Abbreviation" : "EDI",
+		"VendorName" : "Essef Distributors Inc",
+		"_ID" : "CZ389M7JK022F2JMIVBLON"
+	},
+	{
+		"Abbreviation" : "Victor Printing",
+		"VendorName" : "Victor Printing Inc.",
+		"_ID" : "CZ389P32YPFGLWD8J6YQOV"
+	},
+	{
+		"Abbreviation" : "CATANIA",
+		"VendorName" : "Catania Medallic Specialty Inc.",
+		"_ID" : "CZ389P3DHERZ519NA1UKIS"
+	},
+	{
+		"Abbreviation" : "JAYPLASTICS",
+		"VendorName" : "Jay Plastics",
+		"_ID" : "CZ389M7JK022F2OQA5GC8O"
+	},
+	{
+		"Abbreviation" : "STOUSE",
+		"VendorName" : "Stouse",
+		"_ID" : "CZ389M7JK022F2Q07Z2H32"
+	},
+	{
+		"Abbreviation" : "TRO",
+		"VendorName" : "TROPAR/Airflyte Recognition Awards",
+		"_ID" : "CZ389P3DHERZ51DH3ICUTZ"
+	},
+	{
+		"Abbreviation" : "-SHEETLABELS",
+		"VendorName" : "Sheetlabels.com",
+		"_ID" : "NUCVWY4RXEF7OCTDNNR41A"
+	},
+	{
+		"Abbreviation" : "HITPROMOTIONALPRODUCTS",
+		"VendorName" : "Hit Promotional Products",
+		"_ID" : "CZ389M7JK022F2V3Z8QSRZ"
+	},
+	{
+		"Abbreviation" : "-BACKBLAZE",
+		"VendorName" : "Backblaze",
+		"_ID" : "BF9LZGXDXEK1H6U0XMXOWO"
+	},
+	{
+		"Abbreviation" : "MAXAPPAREL",
+		"VendorName" : "Max Apparel",
+		"_ID" : "CZ389M7JK022F2XNUVMYMG"
+	},
+	{
+		"Abbreviation" : "PERFECTLINE",
+		"VendorName" : "Perfect Line (Division of Magnet Group)",
+		"_ID" : "CZ389M7JK022F2YXSP5G6L"
+	},
+	{
+		"Abbreviation" : "LLB",
+		"VendorName" : "LL Bean",
+		"_ID" : "CZ389M7JK022F307QIKU49"
+	},
+	{
+		"Abbreviation" : "BOYTHARNESSCO.",
+		"VendorName" : "Boyt Harness Co.",
+		"_ID" : "CZ389M7JK022F31HOBZWA5"
+	},
+	{
+		"Abbreviation" : "TRADENETPUBLISHING",
+		"VendorName" : "Tradenet Publishing",
+		"_ID" : "CZ389M7JK022F32RM5K4M6"
+	},
+	{
+		"Abbreviation" : "ILLINI",
+		"VendorName" : "Illini",
+		"_ID" : "CZ389M7JK022F341JYZECL"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "R Brown Supply",
+		"_ID" : "NUCVWY4RXEF7OD4V40VBWL"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Qtech.com",
+		"_ID" : "NUCVWY4RXEF7OD651UE756"
+	},
+	{
+		"Abbreviation" : "APBA",
+		"VendorName" : "Aramark\r",
+		"_ID" : "CZ389M7JK022F37VDFE0IL"
+	},
+	{
+		"Abbreviation" : "GARYLINE",
+		"VendorName" : "Garyline",
+		"_ID" : "CZ389M7JK022F395B8T6ZA"
+	},
+	{
+		"Abbreviation" : "WSDISPLAY",
+		"VendorName" : "WS Display",
+		"_ID" : "CZ38A00K2JCOWPWSHHZ5XN"
+	},
+	{
+		"Abbreviation" : "CHULANI",
+		"VendorName" : "Chulani Promotional Products",
+		"_ID" : "CZ389M7JK022F3BP6VNCGT"
+	},
+	{
+		"Abbreviation" : "ROYALINDUSTRIES",
+		"VendorName" : "Royal Industries",
+		"_ID" : "CZ389M7JK022F3CZ4P2HH0"
+	},
+	{
+		"Abbreviation" : "ALTHORPRODUCTSLLC",
+		"VendorName" : "Althor Products LLC",
+		"_ID" : "CZ389P3DHERZ520G08PA66"
+	},
+	{
+		"Abbreviation" : "AAKRONLINE",
+		"VendorName" : "Aakron Line",
+		"_ID" : "CZ389M7JK022F3FJ0CAUU0"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "MaterialConcepts.com",
+		"_ID" : "NUCVWY4RXEF7ODGCKECTMJ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "DiscountRamps.com",
+		"_ID" : "NUCVWY4RXEF7ODHMI7S724"
+	},
+	{
+		"Abbreviation" : "UNIONDO",
+		"VendorName" : "Uniondo",
+		"_ID" : "CZ389M7JK022F3JCTSV6VE"
+	},
+	{
+		"Abbreviation" : "PMGOA",
+		"VendorName" : "PMGOA",
+		"_ID" : "CZ389M7JK022F3KMRMAC3Z"
+	},
+	{
+		"Abbreviation" : "GMGPEN",
+		"VendorName" : "GMG Pen",
+		"_ID" : "CZ389M7JK022F3LWPFPGEX"
+	},
+	{
+		"Abbreviation" : "ALLDAYPROMO",
+		"VendorName" : "All Day Promo",
+		"_ID" : "CZ389M7JK022F3N6N965JZ"
+	},
+	{
+		"Abbreviation" : "TII",
+		"VendorName" : "Tempo Industries Inc.",
+		"_ID" : "CZ389M7JK022F3OGL2SKS9"
+	},
+	{
+		"Abbreviation" : "SP Apparel, Inc.",
+		"VendorName" : "SP Apparel Inc.",
+		"_ID" : "CZ389P3DHERZ52BXGM4S1Y"
+	},
+	{
+		"Abbreviation" : "WBM",
+		"VendorName" : "WB Mason/Allegheny Marking",
+		"_ID" : "CZ389M7JK022F3R0GPORMA"
+	},
+	{
+		"Abbreviation" : "GB",
+		"VendorName" : "Gold Bond Inc. ",
+		"_ID" : "CZ389M7JK022F3SAEJ5I67"
+	},
+	{
+		"Abbreviation" : "MODERNLINE/KURTZBROS",
+		"VendorName" : "ModernLine/Kurtz Bros.",
+		"_ID" : "RJ01AZHUH7ZEHBNF0GYLCG"
+	},
+	{
+		"Abbreviation" : "JDS",
+		"VendorName" : "JDS Industries",
+		"_ID" : "CZ389P3DHERZ52H17VX9BP"
+	},
+	{
+		"Abbreviation" : "ROANOKECUSTOMPRODUCTS",
+		"VendorName" : "Roanoke Custom Products",
+		"_ID" : "CZ389M7IEDNLG4IZYK4OJJ"
+	},
+	{
+		"Abbreviation" : "LP",
+		"VendorName" : "Logo Palaces",
+		"_ID" : "CZ389M7JK022F3XE5TE388"
+	},
+	{
+		"Abbreviation" : "iCI",
+		"VendorName" : "iClick Inc.",
+		"_ID" : "CZ389M7JK022F3YO3MWSMY"
+	},
+	{
+		"Abbreviation" : "BEACONPROMOTIONS/HPG",
+		"VendorName" : "Beacon Promotions (HPG)",
+		"_ID" : "CZ389M7JK022F3ZY1GFJQQ"
+	},
+	{
+		"Abbreviation" : "PS",
+		"VendorName" : "Promo Safe",
+		"_ID" : "CZ389M7JK022F417Z9UP0C"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "NUCVWY4RXEF7OE21JBUP3F"
+	},
+	{
+		"Abbreviation" : "IH",
+		"VendorName" : "Imperial Headwear",
+		"_ID" : "CZ389M7JK022F43RUWYFJI"
+	},
+	{
+		"Abbreviation" : "4EVERPRODUCTS",
+		"VendorName" : "4Ever Products",
+		"_ID" : "CZ38A00K2JCOWQRF167LUM"
+	},
+	{
+		"Abbreviation" : "MAINTROPHYSUPPLY",
+		"VendorName" : "Main Trophy Supply",
+		"_ID" : "CZ389P3DHERZ52SIO9R701"
+	},
+	{
+		"Abbreviation" : "MAP",
+		"VendorName" : "Matthews Architectural Products",
+		"_ID" : "CZ389P2L8W02G8PSZ398CY"
+	},
+	{
+		"Abbreviation" : "PWS",
+		"VendorName" : "PWS",
+		"_ID" : "CZ389M7JK022F48VM6ZELE"
+	},
+	{
+		"Abbreviation" : "BELPROMO",
+		"VendorName" : "BEL Promo",
+		"_ID" : "CZ389M7JK022F4A5K0G7HY"
+	},
+	{
+		"Abbreviation" : "CHARLESRIVER",
+		"VendorName" : "Charles River Apparel",
+		"_ID" : "CZ389P2L8W02G8TMSJMMLB"
+	},
+	{
+		"Abbreviation" : "Team",
+		"VendorName" : "Teamwork Athletic Apparel",
+		"_ID" : "CZ389P2L8W02G8UWQD1RD5"
+	},
+	{
+		"Abbreviation" : "VICTORY",
+		"VendorName" : "Victory",
+		"_ID" : "CZ389P3DHERZ5306B6MXQA"
+	},
+	{
+		"Abbreviation" : "IMPRINTID",
+		"VendorName" : "imprintID",
+		"_ID" : "CZ389M7JK022F4GJ93SY5O"
+	},
+	{
+		"Abbreviation" : "-AMERICANTHERMOPLASTICCOMPANY",
+		"VendorName" : "American Thermoplastic Company",
+		"_ID" : "RJ01AZHUH7ZEHCBNV1NJX1"
+	},
+	{
+		"Abbreviation" : "TMTN",
+		"VendorName" : "Tri-Mountain",
+		"_ID" : "CZ389P2L8W02G91AFGPN3P"
+	},
+	{
+		"Abbreviation" : "-1PASSWORD",
+		"VendorName" : "1Password",
+		"_ID" : "NUCVWY7USG6G2DFRM8C0VQ"
+	},
+	{
+		"Abbreviation" : "ATHLETICKNIT",
+		"VendorName" : "Athletic Knit",
+		"_ID" : "CZ389P2L8W02G9548X06Q4"
+	},
+	{
+		"Abbreviation" : "DM",
+		"VendorName" : "Disc Makers",
+		"_ID" : "RJ01AZHUH7ZEHCI1K55QMA"
+	},
+	{
+		"Abbreviation" : "SBB",
+		"VendorName" : "Steadfast Book Bindery",
+		"_ID" : "RJ01AZHUH7ZEHCJBHYKTCU"
+	},
+	{
+		"Abbreviation" : "GS",
+		"VendorName" : "Game Sportswear",
+		"_ID" : "CZ389M7JK022F4QQRNNPEQ"
+	},
+	{
+		"Abbreviation" : "FS",
+		"VendorName" : "FontSpring",
+		"_ID" : "NUCVWY7USG6G2DNF9509V8"
+	},
+	{
+		"Abbreviation" : "-Xante",
+		"VendorName" : "Xantestore.com",
+		"_ID" : "RH9U1ZDWOGCOBABBLXMM3L"
+	},
+	{
+		"Abbreviation" : "AMERICANZEBRALINE",
+		"VendorName" : "American Zebra Line",
+		"_ID" : "CZ389M7JK022F4UKL4655B"
+	},
+	{
+		"Abbreviation" : "PV",
+		"VendorName" : "Promovision",
+		"_ID" : "CZ389M7JK022F4VUIXP0Y0"
+	},
+	{
+		"Abbreviation" : "PS",
+		"VendorName" : "Packaging Specialties",
+		"_ID" : "CZ389M7JK022F4X4GRGM8V"
+	},
+	{
+		"Abbreviation" : "PHOENIXDATA",
+		"VendorName" : "Phoenix Data Inc.",
+		"_ID" : "CZ389P32YPFGLYQQH2PO5V"
+	},
+	{
+		"Abbreviation" : "BLUERIDGEMOUNTAINWOODCRAFTS",
+		"VendorName" : "Blue Ridge Mountain Woodcrafts",
+		"_ID" : "CZ389P3DHERZ53N57XQVVD"
+	},
+	{
+		"Abbreviation" : "GA",
+		"VendorName" : "Glass America",
+		"_ID" : "CZ389M7JK022F52881EKN9"
+	},
+	{
+		"Abbreviation" : "-PAPERMILLSTORE",
+		"VendorName" : "Papermillstore.com",
+		"_ID" : "NUCVWY4RXEF7OF31S3AVUE"
+	},
+	{
+		"Abbreviation" : "TPD",
+		"VendorName" : "The Printed Drinkware Co",
+		"_ID" : "CZ389M7JK022F54S3OALJY"
+	},
+	{
+		"Abbreviation" : "A&B",
+		"VendorName" : "Above & Beyond",
+		"_ID" : "CZ389M7JK022F5621HWLZA"
+	},
+	{
+		"Abbreviation" : "PITTSBURGHEMBOSSINGSERVICES",
+		"VendorName" : "Pittsburgh Embossing Services (!)",
+		"_ID" : "RJ01AZHUH7ZEHD16NFRLAK"
+	},
+	{
+		"Abbreviation" : "-AMASTI",
+		"VendorName" : "Amasti.com",
+		"_ID" : "NUCVWY4RXEF7OF85JDBJOZ"
+	},
+	{
+		"Abbreviation" : "BOXERCRAFT",
+		"VendorName" : "Boxercraft",
+		"_ID" : "CZ389P2L8W02G9S35ODWOT"
+	},
+	{
+		"Abbreviation" : "EVANSMANUFACTURING",
+		"VendorName" : "Evans Manufacturing",
+		"_ID" : "CZ389M7JK022F5B5SS3NYP"
+	},
+	{
+		"Abbreviation" : "DRUMLINE",
+		"VendorName" : "Drum-Line",
+		"_ID" : "CZ389M7JK022F5CFQLKE84"
+	},
+	{
+		"Abbreviation" : "PRIMELINE",
+		"VendorName" : "Primeline",
+		"_ID" : "CZ389M7JK022F5DPOF5BPK"
+	},
+	{
+		"Abbreviation" : "WFSS",
+		"VendorName" : "West Forest Systems Store",
+		"_ID" : "NUCVWY7USG6G2EAE5WJFUN"
+	},
+	{
+		"Abbreviation" : "TIEOFFICEMATES",
+		"VendorName" : "Tie Office Mates",
+		"_ID" : "RJ01AZHUH7ZEHDBE606U26"
+	},
+	{
+		"Abbreviation" : "WBPROMOTIONS",
+		"VendorName" : "WB Promotions",
+		"_ID" : "CZ389M7JK022F5ITFPD9XU"
+	},
+	{
+		"Abbreviation" : "IRWINENGRAVING",
+		"VendorName" : "Irwin Engraving & Printing",
+		"_ID" : "CZ389P32YPFGLZB5I7G8KP"
+	},
+	{
+		"Abbreviation" : "PLASTEKCARDS",
+		"VendorName" : "Plastek Cards",
+		"_ID" : "CZ389M7JK022F5LDBCH6KE"
+	},
+	{
+		"Abbreviation" : "IDPRODUCTSOURCE",
+		"VendorName" : "IDProductsource",
+		"_ID" : "CZ389M7JK022F5MN965BZU"
+	},
+	{
+		"Abbreviation" : "CMS",
+		"VendorName" : "Continental Mkting Svc Inc",
+		"_ID" : "CZ389M7JK022F5NX6ZKEYC"
+	},
+	{
+		"Abbreviation" : "MSB",
+		"VendorName" : "Mineral Springs Bottling Company",
+		"_ID" : "CZ389M7JK022F5P74T38T8"
+	},
+	{
+		"Abbreviation" : "ADGPROMOTIONAL",
+		"VendorName" : "ADG Promotional",
+		"_ID" : "CZ389M7JK022F5QH2MLOBY"
+	},
+	{
+		"Abbreviation" : "KP",
+		"VendorName" : "Knepper Press",
+		"_ID" : "RJ01AZHUH7ZEHDLLOKXFK5"
+	},
+	{
+		"Abbreviation" : "KOBE",
+		"VendorName" : "Kobe",
+		"_ID" : "CZ389P2L8W02GAB88ZSMIR"
+	},
+	{
+		"Abbreviation" : "SSW",
+		"VendorName" : "Story Supply Warehouse",
+		"_ID" : "CZ38A00K2JCOWSGO4JH8ES"
+	},
+	{
+		"Abbreviation" : "TREEFORMS",
+		"VendorName" : "Treeforms, Inc.",
+		"_ID" : "CZ389P3DHERZ54J1PGJNJO"
+	},
+	{
+		"Abbreviation" : "MICROFORMAT",
+		"VendorName" : "Micro Format, Inc.",
+		"_ID" : "RJ01AZHUH7ZEHDRZDOHI3D"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Inca Repair",
+		"_ID" : "NUCVWY4RXEF7OG087G2H37"
+	},
+	{
+		"Abbreviation" : "MODERNREPRODUCTIONS",
+		"VendorName" : "Modern Reproductions",
+		"_ID" : "CZ38A00K2JCOWSOBRGV7C6"
+	},
+	{
+		"Abbreviation" : "MP",
+		"VendorName" : "Max Pack",
+		"_ID" : "CZ389M7JK022F638GUJK4L"
+	},
+	{
+		"Abbreviation" : "CLASSICMEDALLICS",
+		"VendorName" : "Classic Medallics, Inc",
+		"_ID" : "CZ389P3DHERZ54QPCDVOFR"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Buy.Xante.com",
+		"_ID" : "NUCVWY4RXEF7OG5BYQ0AIF"
+	},
+	{
+		"Abbreviation" : "SHOWDOWN",
+		"VendorName" : "Showdown Displays",
+		"_ID" : "CZ389M7JK022F672AB1WI4"
+	},
+	{
+		"Abbreviation" : "SILVERGALLERY",
+		"VendorName" : "Silver Gallery",
+		"_ID" : "CZ389P3DHERZ54UJ5UZXLQ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "West Central Equipment",
+		"_ID" : "NUCVWY4RXEF7OGBPNTWZ2B"
+	},
+	{
+		"Abbreviation" : "Tri-Ad",
+		"VendorName" : "Tri-Ad Litho, Inc.",
+		"_ID" : "CZ389P32YPFGM04I43Q388"
+	},
+	{
+		"Abbreviation" : "ART",
+		"VendorName" : "Artmetal",
+		"_ID" : "CZ389M7JK022F6EPX8QMB7"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Shopmelco.com",
+		"_ID" : "NUCVWY4RXEF7OGFJHAMQ9D"
+	},
+	{
+		"Abbreviation" : "WMK",
+		"VendorName" : "WordMark, LLC",
+		"_ID" : "CZ389M7JK022F6H9SVVTSG"
+	},
+	{
+		"Abbreviation" : "ALFAINSTRUMENTSMFGCO",
+		"VendorName" : "Alfa Instruments Mfg Co",
+		"_ID" : "NUCVWY6645QBPX0W75J3KR"
+	},
+	{
+		"Abbreviation" : "BLOSSOMYPROMOTION",
+		"VendorName" : "Blossomy Promotion",
+		"_ID" : "NUCVWY6645QBPX264YZYAY"
+	},
+	{
+		"Abbreviation" : "DFS",
+		"VendorName" : "DFS",
+		"_ID" : "NUCVWY6645QBPX4Q0LZPL1"
+	},
+	{
+		"Abbreviation" : "PB",
+		"VendorName" : "Photo Brasives",
+		"_ID" : "NUCVWY4RXEF7OGN747PM8Y"
+	},
+	{
+		"Abbreviation" : "RPM",
+		"VendorName" : "Rayzist Photo Mask Inc",
+		"_ID" : "NUCVWY4RXEF7OGOH214O52"
+	},
+	{
+		"Abbreviation" : "CI",
+		"VendorName" : "Industries/Precision Finishing",
+		"_ID" : "NUCVWY4RXEF7OGPQZUJQ20"
+	},
+	{
+		"Abbreviation" : "OS",
+		"VendorName" : "O & S Supply Company",
+		"_ID" : "NUCVWY6645QBPXB3PP9VV0"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "IKONICS",
+		"_ID" : "NUCVWY4RXEF7OGTKTBGNWJ"
+	},
+	{
+		"Abbreviation" : "GEN",
+		"VendorName" : "Genesis",
+		"_ID" : "NUCVWY6645QBPXDNLCN1KH"
+	},
+	{
+		"Abbreviation" : "BIGDOGGRAPHICS",
+		"VendorName" : "Big Dog Graphics",
+		"_ID" : "NUCVWY6645QBPXEXJ63TR4"
+	},
+	{
+		"Abbreviation" : "AAA Eng",
+		"VendorName" : "AAA Engraving",
+		"_ID" : "CZ389P2L8W02GBHC92TKOH"
+	},
+	{
+		"Abbreviation" : "FW",
+		"VendorName" : "Foamworx",
+		"_ID" : "NUCVWY6645QBPXIRCMPXE4"
+	},
+	{
+		"Abbreviation" : "PCNAMETAG",
+		"VendorName" : "PC/Nametag Inc",
+		"_ID" : "NUCVWY6645QBPXK1AG6DP0"
+	},
+	{
+		"Abbreviation" : "INNOVATIONLINE",
+		"VendorName" : "Innovation Line",
+		"_ID" : "NUCVWY6645QBPXLB89YSYB"
+	},
+	{
+		"Abbreviation" : "PL",
+		"VendorName" : "PRO Label Inc.",
+		"_ID" : "RJ01AW56C984ZQLS8KAHDZ"
+	},
+	{
+		"Abbreviation" : "ARIELPREMIUMSUPPLY",
+		"VendorName" : "Ariel Premium Supply",
+		"_ID" : "NUCVWY6645QBPXNV3X3Z8J"
+	},
+	{
+		"Abbreviation" : "THE CERTIFICATESOURCE",
+		"VendorName" : "The Certificate Source",
+		"_ID" : "NUCVWY6645QBPXP51QJ98V"
+	},
+	{
+		"Abbreviation" : "FG",
+		"VendorName" : "Finn Graphics Inc",
+		"_ID" : "NUCVWY6645QBPXQEZK90NY"
+	},
+	{
+		"Abbreviation" : "POCKETFOLDERSFAST",
+		"VendorName" : "Pocket Folders Fast",
+		"_ID" : "CZ389M7JK022F79CGXPLBV"
+	},
+	{
+		"Abbreviation" : "CC",
+		"VendorName" : "Chemical Concepts",
+		"_ID" : "NUCVWY4RXEF7OHA60ZR35J"
+	},
+	{
+		"Abbreviation" : "SIMBA",
+		"VendorName" : "Simba",
+		"_ID" : "CZ389P3DHERZ55Y3AAZ74J"
+	},
+	{
+		"Abbreviation" : "SAFETYMADE",
+		"VendorName" : "Safety Made",
+		"_ID" : "NUCVWY6645QBPXVIQUSKAI"
+	},
+	{
+		"Abbreviation" : "PBC",
+		"VendorName" : "Pioneer Balloon Co.",
+		"_ID" : "NUCVWY6645QBPXWSOO7MPL"
+	},
+	{
+		"Abbreviation" : "GLASSGRAPHICS",
+		"VendorName" : "Glass Graphics ",
+		"_ID" : "CZ389P3DHERZ561X3RQT03"
+	},
+	{
+		"Abbreviation" : "ATHENAPROMO",
+		"VendorName" : "Athena Promo",
+		"_ID" : "NUCVWY6645QBPXZCKBQ9JM"
+	},
+	{
+		"Abbreviation" : "TSF",
+		"VendorName" : "TSF Sportswear, LLC",
+		"_ID" : "CZ389P2L8W02GC0HCES1JP"
+	},
+	{
+		"Abbreviation" : "VENTURAPROMOTIONALPRODUCTSINC",
+		"VendorName" : "Ventura Promotional Products Inc.",
+		"_ID" : "NUCVWY6645QBPY1WFZR0RA"
+	},
+	{
+		"Abbreviation" : "MAJESTICBARSKI",
+		"VendorName" : "Majestic Gifts/Barski",
+		"_ID" : "YQS77MEM9VK985I1OVM7Q1"
+	},
+	{
+		"Abbreviation" : "GPSA\r",
+		"VendorName" : "GPSA",
+		"_ID" : "CZ389P2L8W02GC4B5WRQH7"
+	},
+	{
+		"Abbreviation" : "RABCOPRODUCTS",
+		"VendorName" : "Rabco Products",
+		"_ID" : "NUCVWY6645QBPY5Q9H2I0Q"
+	},
+	{
+		"Abbreviation" : "BALLPRO",
+		"VendorName" : "Ball Pro",
+		"_ID" : "NUCVWY6645QBPY707AP2GW"
+	},
+	{
+		"Abbreviation" : "-NATIONALCHURCHSUPPLY",
+		"VendorName" : "National Church Supply",
+		"_ID" : "NUCVWY4RXEF7OHPHAWDK6T"
+	},
+	{
+		"Abbreviation" : "Quik",
+		"VendorName" : "Quikey",
+		"_ID" : "NUCVWY6645QBPY9K2Y73BU"
+	},
+	{
+		"Abbreviation" : "GC",
+		"VendorName" : "Gralen Company",
+		"_ID" : "NUCVWY6645QBPYAU0RO6PB"
+	},
+	{
+		"Abbreviation" : "GEMLINE",
+		"VendorName" : "Gemline",
+		"_ID" : "NUCVWY6645QBPYC3YLR86Z"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "AWT - Chicago",
+		"_ID" : "NUCVWY4RXEF7OHUL27J6F5"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Buds Graphic Sales",
+		"_ID" : "NUCVWY4RXEF7OHX4XVI2AW"
+	},
+	{
+		"Abbreviation" : "FIELDSMFG",
+		"VendorName" : "Fields Manufacturing Inc.",
+		"_ID" : "NUCVWY6645QBPYH7PWX4S5"
+	},
+	{
+		"Abbreviation" : "PR",
+		"VendorName" : "ProRose Inc.",
+		"_ID" : "NUCVWY6645QBPYIHNR0JIJ"
+	},
+	{
+		"Abbreviation" : "QUINNFLAGS",
+		"VendorName" : "Quinn Flags",
+		"_ID" : "NUCVWY6645QBPYJRLKS61X"
+	},
+	{
+		"Abbreviation" : "ASG",
+		"VendorName" : "All-Secure Graphics LLC",
+		"_ID" : "NUCVWY6645QBPYL1JF0Y47"
+	},
+	{
+		"Abbreviation" : "JIT",
+		"VendorName" : "JIT Manufacturing Inc",
+		"_ID" : "NUCVWY6645QBPYMBH8GGN7"
+	},
+	{
+		"Abbreviation" : "SUNJOYGROUP",
+		"VendorName" : "SunJoy Group Inc",
+		"_ID" : "NUCVWY6645QBPYNLF1WWLL"
+	},
+	{
+		"Abbreviation" : "CUSTOMIZESOLUTIONS",
+		"VendorName" : "Customize Solutions",
+		"_ID" : "NUCVWY6645QBPYOVCVN0OF"
+	},
+	{
+		"Abbreviation" : "SL",
+		"VendorName" : "Strong Leather Co.",
+		"_ID" : "NUCVWY6645QBPYQ5AP65WE"
+	},
+	{
+		"Abbreviation" : "STOPNGOLINE",
+		"VendorName" : "StopNGo Line",
+		"_ID" : "NUCVWY6645QBPYRF8J73XY"
+	},
+	{
+		"Abbreviation" : "ASI",
+		"VendorName" : "ASI",
+		"_ID" : "YQS77MEM9VK9868UF9PMLF"
+	},
+	{
+		"Abbreviation" : "MIM",
+		"VendorName" : "Move In Media",
+		"_ID" : "NUCVWY6645QBPYV921947R"
+	},
+	{
+		"Abbreviation" : "CUTTER&BUCK",
+		"VendorName" : "Cutter&Buck",
+		"_ID" : "NUCVWY2CWLAJO1BIPRFX35"
+	},
+	{
+		"Abbreviation" : "-PAPERCONE",
+		"VendorName" : "Papercone",
+		"_ID" : "NUCVWY4RXEF7OIF03GG7M5"
+	},
+	{
+		"Abbreviation" : "-CLEVERBRIDGE",
+		"VendorName" : "Cleverbridge",
+		"_ID" : "NUCVWY7USG6G2HC4YPIGLN"
+	},
+	{
+		"Abbreviation" : "CA",
+		"VendorName" : "Creative Appliques",
+		"_ID" : "NUCVWY7USG6G2HDEWIXILT"
+	},
+	{
+		"Abbreviation" : "KB",
+		"VendorName" : "Kanata Blanket - Pro Towels",
+		"_ID" : "NUCVWY6645QBPZ1MR4LXAF"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Badge-A-Mint",
+		"_ID" : "YQS77MEM9VK986HRZZYL4E"
+	},
+	{
+		"Abbreviation" : "-SUPPLIESFORMAILERS",
+		"VendorName" : "Suppliesformailers.com",
+		"_ID" : "NUCVWY4RXEF7OILDSK7CLU"
+	},
+	{
+		"Abbreviation" : "CUSTOMPLASTICSPECIALTIES",
+		"VendorName" : "Custom Plastic Specialties",
+		"_ID" : "NUCVWY6645QBPZ5GKLFAHW"
+	},
+	{
+		"Abbreviation" : "MRK",
+		"VendorName" : "Marck & Associates, Inc.",
+		"_ID" : "YQS77MEM9VK986LLTH130I"
+	},
+	{
+		"Abbreviation" : "-MADERIA",
+		"VendorName" : "Maderia USA",
+		"_ID" : "YQS77MEM9VK986MVRAGC5M"
+	},
+	{
+		"Abbreviation" : "AMERICANACCENTS",
+		"VendorName" : "American Accents",
+		"_ID" : "NUCVWY6645QBPZ9AE1XWJF"
+	},
+	{
+		"Abbreviation" : "BH",
+		"VendorName" : "B&H Photo & Video",
+		"_ID" : "NUCVWY7USG6G2HNMF3EMVQ"
+	},
+	{
+		"Abbreviation" : "HP",
+		"VendorName" : "Hotline Products",
+		"_ID" : "NUCVWY6645QBPZBU9P4HMD"
+	},
+	{
+		"Abbreviation" : "-UNITEDSTATESPLASTICS",
+		"VendorName" : "United States Plastics Corp. ",
+		"_ID" : "NUCVWY4RXEF7OIUBDAT4A3"
+	},
+	{
+		"Abbreviation" : "OC",
+		"VendorName" : "Outdoor Cap",
+		"_ID" : "NUCVWY2CWLAJO1TDV905V9"
+	},
+	{
+		"Abbreviation" : "NEWINGHALL",
+		"VendorName" : "Newing-Hall, Inc.",
+		"_ID" : "YQS77MEM9VK986UJE7TPFX"
+	},
+	{
+		"Abbreviation" : "FSG",
+		"VendorName" : "FSG Crest",
+		"_ID" : "NUCVWY6645QBPZGY0ZIV2O"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Lucky Clover Trading Co.",
+		"_ID" : "YQS77MEM9VK986X39V0QVX"
+	},
+	{
+		"Abbreviation" : "BLUPRIMEPLAYINGCARDS",
+		"VendorName" : "Blu Prime Playing Cards",
+		"_ID" : "NUCVWY6645QBPZJHWN6D02"
+	},
+	{
+		"Abbreviation" : "-MIDVALE",
+		"VendorName" : "Midvale Box",
+		"_ID" : "NUCVWY4RXEF7OJ1Z090O2R"
+	},
+	{
+		"Abbreviation" : "RO",
+		"VendorName" : "Rugged Outfitters",
+		"_ID" : "RJ01AW56C984ZSL8URC84O"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Walters Electric",
+		"_ID" : "NUCVWY4RXEF7OJ4IVWRM76"
+	},
+	{
+		"Abbreviation" : "S&S",
+		"VendorName" : "S&S Activewear",
+		"_ID" : "NUCVWY2CWLAJO23LDURNI4"
+	},
+	{
+		"Abbreviation" : "SIGNBRACKETSTORE",
+		"VendorName" : "Sign Bracket Store",
+		"_ID" : "CZ38A015KY2K8DEVKF4K7F"
+	},
+	{
+		"Abbreviation" : "DC",
+		"VendorName" : "Devon Corporation",
+		"_ID" : "NUCVWY6645QBPZR5JL16J7"
+	},
+	{
+		"Abbreviation" : "-Brown ",
+		"VendorName" : "Brown Manufacturing",
+		"_ID" : "NUCVWY4RXEF7OJ9MN6R29L"
+	},
+	{
+		"Abbreviation" : "-ValleyLitho",
+		"VendorName" : "ValleyLitho.com",
+		"_ID" : "NUCVWY4RXEF7OJAWL0DDAJ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "RS. Hughes",
+		"_ID" : "NUCVWY4RXEF7OJC6ITUM9V"
+	},
+	{
+		"Abbreviation" : "GOLDSTAR",
+		"VendorName" : "Goldstar",
+		"_ID" : "NUCVWY6645QBPZW9AV0KR0"
+	},
+	{
+		"Abbreviation" : "PX",
+		"VendorName" : "Posh Xessories",
+		"_ID" : "NUCVWY6645QBPZXJ8OIYXP"
+	},
+	{
+		"Abbreviation" : "PBC",
+		"VendorName" : "Pioneer Branding Co.",
+		"_ID" : "NUCVWY6645QBPZYT6I9F62"
+	},
+	{
+		"Abbreviation" : "SP",
+		"VendorName" : "Silipint Inc",
+		"_ID" : "NUCVWY6645QBQ0034BOIJZ"
+	},
+	{
+		"Abbreviation" : "-PITTPRESSREPAIR",
+		"VendorName" : "Pitt Press Repair",
+		"_ID" : "NUCVWY4RXEF7OJIK7XM2HC"
+	},
+	{
+		"Abbreviation" : "DTC",
+		"VendorName" : "Dixon Ticonderoga Company",
+		"_ID" : "NUCVWY6645QBQ02MZZN19E"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Rocket Industrial",
+		"_ID" : "NUCVWY4RXEF7OJL43LD41Z"
+	},
+	{
+		"Abbreviation" : "LM",
+		"VendorName" : "Logomark/Valumark",
+		"_ID" : "NUCVWY6645QBQ056VMJENP"
+	},
+	{
+		"Abbreviation" : "WEBB",
+		"VendorName" : "Webb Company",
+		"_ID" : "NUCVWY6645QBQ06GTG3VRQ"
+	},
+	{
+		"Abbreviation" : "CUSTOMCOLORSOLUTIONS",
+		"VendorName" : "Custom Color Solutions",
+		"_ID" : "NUCVWY6645QBQ07QR9KU0U"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Surplustoner.com",
+		"_ID" : "NUCVWY4RXEF7OJQ7UVCC10"
+	},
+	{
+		"Abbreviation" : "-PRINTFINISH",
+		"VendorName" : "Printfinish.com",
+		"_ID" : "NUCVWY4RXEF7OJRHSORFZY"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Pillar & Sons",
+		"_ID" : "NUCVWY4RXEF7OJSRQIE8TY"
+	},
+	{
+		"Abbreviation" : "-NEENAH",
+		"VendorName" : "Neenah Mill",
+		"_ID" : "RH9U1ZDWOGCOBFCJ0QK7G8"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "TonerCartridgeDepot.com",
+		"_ID" : "NUCVWY4RXEF7OJVBM5MXSJ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "MyBindery.com",
+		"_ID" : "NUCVWY4RXEF7OJWLJZ28FR"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Allied Electronics.com",
+		"_ID" : "NUCVWY4RXEF7OJXVHSKYF4"
+	},
+	{
+		"Abbreviation" : "PSS",
+		"VendorName" : "Pillar & Son's ",
+		"_ID" : "NUCVWY4RXEF7OJZ5FMAN92"
+	},
+	{
+		"Abbreviation" : "NO",
+		"VendorName" : "Norton",
+		"_ID" : "BF9LZGXDXEK1HDZSPMLW9A"
+	},
+	{
+		"Abbreviation" : "OP",
+		"VendorName" : "Surplustoner.com\r",
+		"_ID" : "BF9LZGXDXEK1HE12NGQRVV"
+	},
+	{
+		"Abbreviation" : "JPP",
+		"VendorName" : "Johnson Plastics Plus",
+		"_ID" : "YQS77MEM9VK98837A2DP3K"
+	},
+	{
+		"Abbreviation" : "HI",
+		"VendorName" : "Howard Industries",
+		"_ID" : "YQS77MEM9VK9884H7VZCEO"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Printscape",
+		"_ID" : "CZ38A015KY2K8EFVTBGL64"
+	},
+	{
+		"Abbreviation" : "-GRAPHCO",
+		"VendorName" : "GRAPHCO",
+		"_ID" : "NUCVWY4RXEF7OK9CYAFDJN"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "GP Industrial USA.Com",
+		"_ID" : "NUCVWY4RXEF7OKAMW4CUTU"
+	},
+	{
+		"Abbreviation" : "TMSPROMOCORP",
+		"VendorName" : "TMS Promo Corp.",
+		"_ID" : "CZ389P32YPFGM43FCDYNBX"
+	},
+	{
+		"Abbreviation" : "STR",
+		"VendorName" : "Strategia",
+		"_ID" : "YQS77MEM9VK988AUX1LLCS"
+	},
+	{
+		"Abbreviation" : "COEDISTRIBUTING",
+		"VendorName" : "COE Distributing",
+		"_ID" : "YQS77MEM9VK988DESOFYZC"
+	},
+	{
+		"Abbreviation" : "-Mohawk ",
+		"VendorName" : "Mohawk Mill",
+		"_ID" : "M5LI0A7WYFKQUS7G0GOLIQ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "biggestbook.com",
+		"_ID" : "M5LI0A7WYFKQUS8PYA3NQO"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Pioneer Supply",
+		"_ID" : "M5LI0A7WYFKQUSB9TWXS2F"
+	},
+	{
+		"Abbreviation" : "OFFTHEWALLGRAPHICS",
+		"VendorName" : "Off the Wall Graphics",
+		"_ID" : "YQS77MEM9VK988JSHSNBOJ"
+	},
+	{
+		"Abbreviation" : "ROYALSOVEREIGN",
+		"VendorName" : "Royal Sovereign",
+		"_ID" : "NUCVWY4RXEF7OKOO864E09"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Office Equipment Machine Shop",
+		"_ID" : "NUCVWY4RXEF7OKPY5ZNDZV"
+	},
+	{
+		"Abbreviation" : "PBU",
+		"VendorName" : "PromoBiz USA",
+		"_ID" : "NUCVWY6645QBQ1A0Y0WL9K"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Ink4Mail.com",
+		"_ID" : "NUCVWY4RXEF7OKSI1ML8OE"
+	},
+	{
+		"Abbreviation" : "ARA",
+		"VendorName" : "Aramark",
+		"_ID" : "YQS77MEM9VK988RG4PTPKB"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "24HourColor.com",
+		"_ID" : "YQS77MEM9VK988SQ2JKH3P"
+	},
+	{
+		"Abbreviation" : "CALLIBRATED",
+		"VendorName" : "Calibrated (Division of Ennis)",
+		"_ID" : "YQS77MEM9VK988U00D0YYG"
+	},
+	{
+		"Abbreviation" : "FEYPROMO",
+		"VendorName" : "Fey Promo",
+		"_ID" : "NUCVWY6645QBQ1GEN4OD92"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Salute Promos",
+		"_ID" : "NUCVWY6645QBQ1HOKY4SUS"
+	},
+	{
+		"Abbreviation" : "BSI",
+		"VendorName" : "BSI/Identity Group",
+		"_ID" : "NUCVWY6645QBQ1IYIRK9DN"
+	},
+	{
+		"Abbreviation" : "DIGISPEC",
+		"VendorName" : "Digispec",
+		"_ID" : "NUCVWY6645QBQ1K8GL4RGV"
+	},
+	{
+		"Abbreviation" : "QC",
+		"VendorName" : "Quint Creative",
+		"_ID" : "YQS77MEM9VK9891NN9WY9G"
+	},
+	{
+		"Abbreviation" : "PITTSBURGHPRINTHOUSE",
+		"VendorName" : "Pittsburgh Print House",
+		"_ID" : "IBMUF05PJI8TDTXIXUJQTW"
+	},
+	{
+		"Abbreviation" : "COLORINGBOOK",
+		"VendorName" : "Coloring Book Solutions",
+		"_ID" : "NUCVWY6645QBQ1PC7VD1XD"
+	},
+	{
+		"Abbreviation" : "JC",
+		"VendorName" : "Juno Calendars",
+		"_ID" : "NUCVWY6645QBQ1QM5PARXJ"
+	},
+	{
+		"Abbreviation" : "MGC",
+		"VendorName" : "Moderne Glass Company",
+		"_ID" : "NUCVWY6645QBQ1RW3JA1BO"
+	},
+	{
+		"Abbreviation" : "Caporaso",
+		"VendorName" : "Caporaso Sales Corp., Inc.",
+		"_ID" : "YQS77MEM9VK98981CEWB0H"
+	},
+	{
+		"Abbreviation" : "GraphtecAmericaStore",
+		"VendorName" : "Graphtec America Store",
+		"_ID" : "NUCVWY4RXEF7OLBN4ZB3Z1"
+	},
+	{
+		"Abbreviation" : "LEPRECHAUNPROMOTIONS",
+		"VendorName" : "Leprechaun Promotions, LLC",
+		"_ID" : "NUCVWY6645QBQ1VPX0IKUA"
+	},
+	{
+		"Abbreviation" : "SNUGZUSA",
+		"VendorName" : "SnugzUSA",
+		"_ID" : "NUCVWY6645QBQ1WZUUEKO2"
+	},
+	{
+		"Abbreviation" : "ITG",
+		"VendorName" : "Intransit Global",
+		"_ID" : "NUCVWY6645QBQ1Y9SNTND3"
+	},
+	{
+		"Abbreviation" : "LAURELNURSERY",
+		"VendorName" : "Laurel Nursery (Yeti's)",
+		"_ID" : "YQS77MEM9VK989FOZCZUA5"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Wilson Group",
+		"_ID" : "NUCVWY4RXEF7OLJARWU025"
+	},
+	{
+		"Abbreviation" : "SYNA",
+		"VendorName" : "Sew Ya Need A...",
+		"_ID" : "NUCVWY2CWLAJO4ID9UQ6A6"
+	},
+	{
+		"Abbreviation" : "BCCSOFTWARE",
+		"VendorName" : "BCC Software, LLC",
+		"_ID" : "YQS77MEM9VK989JISTRWUX"
+	},
+	{
+		"Abbreviation" : "SUPA",
+		"VendorName" : "SupaColor USA Inc.",
+		"_ID" : "1711ZO65QIJLNSJUYPUXH3D"
+	},
+	{
+		"Abbreviation" : "NATIONALIMPRINT",
+		"VendorName" : "National Imprint Corporation",
+		"_ID" : "YQS77MEM9VK989NCMAC5HI"
+	},
+	{
+		"Abbreviation" : "NORTHEASTERNPLASTICS",
+		"VendorName" : "Northeastern Plastics",
+		"_ID" : "NUCVWY6645QBQ29R929SI7"
+	},
+	{
+		"Abbreviation" : "TOWELSPECIALTIES",
+		"VendorName" : "Towel Specialties",
+		"_ID" : "NUCVWY6645QBQ2B16W0BHB"
+	},
+	{
+		"Abbreviation" : "MBLOCK",
+		"VendorName" : "M. Block & Sons, Inc.",
+		"_ID" : "YQS77MEM9VK989R6FRT29P"
+	},
+	{
+		"Abbreviation" : "CARHARTT",
+		"VendorName" : "Carhartt (retail account)",
+		"_ID" : "YQS77MEM9VK989SGDLCG8J"
+	},
+	{
+		"Abbreviation" : "-DotWorks",
+		"VendorName" : "Dot Works",
+		"_ID" : "NUCVWY4RXEF7OLXC3YLI0R"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Surefeed Engineering",
+		"_ID" : "NUCVWY4RXEF7OLYM1S41PB"
+	},
+	{
+		"Abbreviation" : "GLANTZ",
+		"VendorName" : "Glantz",
+		"_ID" : "YQS77MEM9VK989XK4VIIG6"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "The Stationery Shop",
+		"_ID" : "8G10SHXEQFKV8N10T2P82N"
+	},
+	{
+		"Abbreviation" : "HAMPTON",
+		"VendorName" : "Hampton Office Products",
+		"_ID" : "YQS77MEM9VK98A040ITR3U"
+	},
+	{
+		"Abbreviation" : "ENNISCOSHOCKTON",
+		"VendorName" : "Ennis (Coshocton, OH)",
+		"_ID" : "NUCVWY6645QBQ2MINAM09M"
+	},
+	{
+		"Abbreviation" : "ADM",
+		"VendorName" : "Admore Folders (Division of Ennis)",
+		"_ID" : "NUCVWY6645QBQ2NSL4ABTR"
+	},
+	{
+		"Abbreviation" : "CH",
+		"VendorName" : "Chocolate Inn/Lanco",
+		"_ID" : "NUCVWY6645QBQ2P2IXTIVV"
+	},
+	{
+		"Abbreviation" : "KOOZIE",
+		"VendorName" : "Koozie Group",
+		"_ID" : "NUCVWY6645QBQ2QCGRJ7ZZ"
+	},
+	{
+		"Abbreviation" : "-Sunraise",
+		"VendorName" : "Sunraise.com",
+		"_ID" : "BF9LZIB81SRNTDJN6SSOTK"
+	},
+	{
+		"Abbreviation" : "USACUSTOMPAD",
+		"VendorName" : "USA Custom Pad Corp",
+		"_ID" : "NUCVWY6645QBQ2SWCESEC1"
+	},
+	{
+		"Abbreviation" : "EPC",
+		"VendorName" : "Epoly Corp.",
+		"_ID" : "NUCVWY6645QBQ2U6A8NV60"
+	},
+	{
+		"Abbreviation" : "EMP",
+		"VendorName" : "Empire USA",
+		"_ID" : "NUCVWY6645QBQ2VG8291OV"
+	},
+	{
+		"Abbreviation" : "MB",
+		"VendorName" : "Mechling Bookbindery & Bookbinders Workshop",
+		"_ID" : "RJ01AZHUH7ZEHK88DK8E3U"
+	},
+	{
+		"Abbreviation" : "NPI",
+		"VendorName" : "Nu Promo International",
+		"_ID" : "NUCVWY6645QBQ2Y03PFQKX"
+	},
+	{
+		"Abbreviation" : "-CFSBINDING",
+		"VendorName" : "CFS Binding Supplies",
+		"_ID" : "BF9LZIB81SRNTDRATQLMAU"
+	},
+	{
+		"Abbreviation" : "Time",
+		"VendorName" : "Time Frame / Mojo Magnets",
+		"_ID" : "NUCVWY6645QBQ30JZCZLQ4"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Discount Copier Center",
+		"_ID" : "BF9LZIB81SRNTDTUPE5D5S"
+	},
+	{
+		"Abbreviation" : "STERLINGCUTGLASS",
+		"VendorName" : "Sterling Cut Glass",
+		"_ID" : "YQS77MEM9VK98AHZ628564"
+	},
+	{
+		"Abbreviation" : "-PRINTERSPARTS&EQUIPMENT",
+		"VendorName" : "Printers Parts & Equipment",
+		"_ID" : "BF9LZIB81SRNTDWEL1I1D3"
+	},
+	{
+		"Abbreviation" : "TRX",
+		"VendorName" : "Transfer Express",
+		"_ID" : "CZ389P2L8W02GH5IKXIXAW"
+	},
+	{
+		"Abbreviation" : "ERB",
+		"VendorName" : "ERB Safety",
+		"_ID" : "NUCVWY6645QBQ36XOI34C2"
+	},
+	{
+		"Abbreviation" : "RIVERSGARMENT",
+		"VendorName" : "Rivers Garment Inc.",
+		"_ID" : "NUCVWY6645QBQ387MBI791"
+	},
+	{
+		"Abbreviation" : "ENNISFTSCOTT",
+		"VendorName" : "Ennis (FT. Scott, KS)",
+		"_ID" : "YQS77MEM9VK98AOCV88SMP"
+	},
+	{
+		"Abbreviation" : "TGI",
+		"VendorName" : "Tranter Graphics, Inc.",
+		"_ID" : "RJ01AZHUH7ZEHKM9PNYH7P"
+	},
+	{
+		"Abbreviation" : "Para",
+		"VendorName" : "Paramount Headwear",
+		"_ID" : "CZ389P2L8W02GHBWA2XDIN"
+	},
+	{
+		"Abbreviation" : "JORNIK",
+		"VendorName" : "Jornik Manufacturing Corp.",
+		"_ID" : "NUCVWY6645QBQ3DBDNPJU3"
+	},
+	{
+		"Abbreviation" : "EPILOG",
+		"VendorName" : "Epilog Laser",
+		"_ID" : "YQS77MEM9VK98ATGMJRT9Y"
+	},
+	{
+		"Abbreviation" : "K1",
+		"VendorName" : "K1 Sportswear, Inc",
+		"_ID" : "CZ389P2L8W02GHFQ3L36Q0"
+	},
+	{
+		"Abbreviation" : "IMAGEN",
+		"VendorName" : "Imagen Brands",
+		"_ID" : "NUCVWY6645QBQ3H575ANPJ"
+	},
+	{
+		"Abbreviation" : "GEMINI",
+		"VendorName" : "Gemini",
+		"_ID" : "NUCVWY6645QBQ3KZ0M7XHB"
+	},
+	{
+		"Abbreviation" : "LEEDS(PCNA)",
+		"VendorName" : "LEEDS (PCNA)",
+		"_ID" : "NUCVWY6645QBQ3NIW92155"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "DTG Printer Parts",
+		"_ID" : "NUCVWY4RXEF7ON79XOAFE5"
+	},
+	{
+		"Abbreviation" : "MANUFACTURING",
+		"VendorName" : "Numo Manufacturing",
+		"_ID" : "NUCVWY6645QBQ3SMNJ6Z4V"
+	},
+	{
+		"Abbreviation" : "BAMBAMS",
+		"VendorName" : "BamBams",
+		"_ID" : "NUCVWY6645QBQ3TWLCT7GC"
+	},
+	{
+		"Abbreviation" : "TT",
+		"VendorName" : "Thought Tech",
+		"_ID" : "NUCVWY7USG6G2M88MDZNDA"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Firebirdink.com",
+		"_ID" : "NUCVWY4RXEF7ONDNMS0EAT"
+	},
+	{
+		"Abbreviation" : "HARBOR",
+		"VendorName" : "Harbor Sales Company",
+		"_ID" : "YQS77MEM9VK98BCLPV45HY"
+	},
+	{
+		"Abbreviation" : "TROYSUNSHADE",
+		"VendorName" : "Troy Sunshade Co.",
+		"_ID" : "IBMUF05PJI8TDW9QY97DGH"
+	},
+	{
+		"Abbreviation" : "ITSupplies",
+		"VendorName" : "IT Supplies",
+		"_ID" : "YQS77MEM9VK98BGFJBV8H0"
+	},
+	{
+		"Abbreviation" : "ABCPromotions, Inc",
+		"VendorName" : "ABC Promotions, Inc",
+		"_ID" : "NUCVWY6645QBQ42U63G9ML"
+	},
+	{
+		"Abbreviation" : "DELUXE",
+		"VendorName" : "Deluxe",
+		"_ID" : "YQS77MEM9VK98BIZEYSVR9"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "The Richardson Company",
+		"_ID" : "NUCVWY4RXEF7ONML7ILIQY"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Godarmachinery.com",
+		"_ID" : "NUCVWY4RXEF7ONNV5C286E"
+	},
+	{
+		"Abbreviation" : "PALMERPRODUCTS",
+		"VendorName" : "Palmer Products Imaging",
+		"_ID" : "YQS77MEM9VK98BMT8F6JD8"
+	},
+	{
+		"Abbreviation" : "FPI",
+		"VendorName" : "Freemen Promos Inc.",
+		"_ID" : "NUCVWY6645QBQ497V720ZI"
+	},
+	{
+		"Abbreviation" : "CAMEONOVELTY&PENCORP",
+		"VendorName" : "Cameo Novelty & Pen Corp",
+		"_ID" : "NUCVWY6645QBQ4BRQUIHPW"
+	},
+	{
+		"Abbreviation" : "STROMBERG",
+		"VendorName" : "StrombergBrand",
+		"_ID" : "NUCVWY6645QBQ4D1ONZ9XH"
+	},
+	{
+		"Abbreviation" : "SPI",
+		"VendorName" : "Swallow Promos Inc.",
+		"_ID" : "NUCVWY6645QBQ4EBMHIKDJ"
+	},
+	{
+		"Abbreviation" : "RITELINE",
+		"VendorName" : "RiteLine",
+		"_ID" : "NUCVWY6645QBQ4FLKBLDYE"
+	},
+	{
+		"Abbreviation" : "USBOX",
+		"VendorName" : "US Box Corp",
+		"_ID" : "NUCVWY6645QBQ4GVI521U6"
+	},
+	{
+		"Abbreviation" : "ALIGHTPROMOS",
+		"VendorName" : "ALight Promos",
+		"_ID" : "NUCVWY6645QBQ4JFDS3XF1"
+	},
+	{
+		"Abbreviation" : "WPC",
+		"VendorName" : "Warwick Publishing Co.",
+		"_ID" : "NUCVWY6645QBQ4KPBM6TDN"
+	},
+	{
+		"Abbreviation" : "ALLAMERICANPRINTSUPPLY",
+		"VendorName" : "All American Print Supply",
+		"_ID" : "YQS77MEM9VK98C0UKHP27T"
+	},
+	{
+		"Abbreviation" : "PILOTPENPROMOTIONAL",
+		"VendorName" : "Pilot Pen Promotional",
+		"_ID" : "NUCVWY6645QBQ4N979HSOP"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Northern Tool ",
+		"_ID" : "NUCVWY4RXEF7OO5QAVF0Q7"
+	},
+	{
+		"Abbreviation" : "VIP",
+		"VendorName" : "Vulcan Information Packaging",
+		"_ID" : "RJ01AZHUH7ZEHM1BAKUXPD"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Overnight Grafix",
+		"_ID" : "CZ38A00K2JCOX0WDQJCIQJ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Jetline",
+		"_ID" : "6G2DI8Z2HQD0SVE991B2Y6"
+	},
+	{
+		"Abbreviation" : "CHAMELEONLIKE,INC",
+		"VendorName" : "Chameleon Like, Inc.",
+		"_ID" : "NUCVWY6645QBQ4UWU7G0ZO"
+	},
+	{
+		"Abbreviation" : "GTG",
+		"VendorName" : "Goldentop Gifts Corp.",
+		"_ID" : "NUCVWY6645QBQ4W6S15QF1"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Kellmark Corporation",
+		"_ID" : "YQS77MEM9VK98CCC0X983A"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "HW Ad Pro. Inc.",
+		"_ID" : "RJ01AW56C984ZXXXQ5KHDR"
+	},
+	{
+		"Abbreviation" : "-MAILERSHAVEN",
+		"VendorName" : "Mailer's Haven",
+		"_ID" : "YQS77MEM9VK98CEVWKT7IO"
+	},
+	{
+		"Abbreviation" : "POWERGRAPHICS",
+		"VendorName" : "Power Graphics",
+		"_ID" : "YQS77MEM9VK98CG5UE8BIV"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Weathertech.com",
+		"_ID" : "LLD7NUOEJ35RI86I7GCCSE"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Philip Goggans",
+		"_ID" : "LLD7NUOEII20E6PCDAOJWF"
+	},
+	{
+		"Abbreviation" : "CSP",
+		"VendorName" : "CanStockPhoto",
+		"_ID" : "YHOH6EISXJXHY3662Y6KBQ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Nordic Co Inc",
+		"_ID" : "SYDVUJ4CXMFP4B2LH4HMA9"
+	},
+	{
+		"Abbreviation" : "ONLINELABELS",
+		"VendorName" : "Online Labels",
+		"_ID" : "1B4KNZF917S32RELTGMRBD6"
+	},
+	{
+		"Abbreviation" : "AEFEMBLEM",
+		"VendorName" : "AEF Emblem",
+		"_ID" : "YQS77MEM9VK98CQDD0PFAN"
+	},
+	{
+		"Abbreviation" : "-3MPROMOTIONALMARKETS",
+		"VendorName" : "3M Promotional Markets",
+		"_ID" : "1I3Y98RWHXEWV4C7L8B5D1"
+	},
+	{
+		"Abbreviation" : "-LIMITEDPAPERS",
+		"VendorName" : "Limitedpapers.com",
+		"_ID" : "LLD7NUOEJ35RI8GPQ36CXA"
+	},
+	{
+		"Abbreviation" : "ORDERTOKENS",
+		"VendorName" : "OrderTokens.com",
+		"_ID" : "1B4KNZF918D6TVG9CZZ7MZ4"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Weststar Solutions",
+		"_ID" : "LLD7NUOEJ35RI8J9LQQJN0"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Richardson Supply",
+		"_ID" : "LLD7NUOEJ35RI8KJJK762G"
+	},
+	{
+		"Abbreviation" : "PROFILEACCESSORIES",
+		"VendorName" : "Profile Accessories",
+		"_ID" : "12GY98UIWXRID9XCMGWFWJ0"
+	},
+	{
+		"Abbreviation" : "KEYSTONE(CUSTOMPLASTICSPECIALTIES,LLC)",
+		"VendorName" : "Keystone (Custom Plastic Specialties, LLC)",
+		"_ID" : "YQS77MEM9VK98CZAXTHRTZ"
+	},
+	{
+		"Abbreviation" : "GILL",
+		"VendorName" : "Gill-Line",
+		"_ID" : "YQS77MEM9VK98D0KVN30TL"
+	},
+	{
+		"Abbreviation" : "TUBELITE",
+		"VendorName" : "Tubelite Denco",
+		"_ID" : "YQS77MEM9VK98D1UTGL9CY"
+	},
+	{
+		"Abbreviation" : "ACCESSLINEPROMOTIONALPRODUCTS",
+		"VendorName" : "Access Line Promotional Products",
+		"_ID" : "G1OJWWNFRQ72Y31B5FL7CM"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Wexler Packaging Products",
+		"_ID" : "LLD7NUOEII20E7B1CC4XLF"
+	},
+	{
+		"Abbreviation" : "BULLET(PCNA)",
+		"VendorName" : "Bullet (PCNA)",
+		"_ID" : "G1OJWWNFRQ72Y354YVW08H"
+	},
+	{
+		"Abbreviation" : "ATTEFF INTERNATIONAL INC",
+		"VendorName" : "Atteff International Inc.",
+		"_ID" : "G1OJWWNFRQ72Y36EWPB7N6"
+	},
+	{
+		"Abbreviation" : "GREENAWALTDESIGN",
+		"VendorName" : "Greenawalt Design",
+		"_ID" : "12GY98UIWXRID9XO3XB8YDT"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Paperpapers.com",
+		"_ID" : "LLD7NUOEII20E7G53MBLEU"
+	},
+	{
+		"Abbreviation" : "-NC CUSTOM",
+		"VendorName" : "NC Custom",
+		"_ID" : "G1OJWWNFR53BU1RSY5HXTO"
+	},
+	{
+		"Abbreviation" : "-MELCO",
+		"VendorName" : "Melco",
+		"_ID" : "LLD7NUOEII20E7IOZ9CR7Y"
+	},
+	{
+		"Abbreviation" : "-GRAINGER",
+		"VendorName" : "Grainger",
+		"_ID" : "LLD7NUOEJ35RI92EP4ZK5L"
+	},
+	{
+		"Abbreviation" : "-COSMOS EXPORTS",
+		"VendorName" : "Cosmos Exports",
+		"_ID" : "G1OJWWNFR53BU1VMRNCTTT"
+	},
+	{
+		"Abbreviation" : "DELFORMS",
+		"VendorName" : "Delforms",
+		"_ID" : "1B4KNZF918D6TVGWBWUJQYB"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "CleanMachineMailing.com",
+		"_ID" : "LLD7NUOEII20E7NSQLPKNX"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "TheSuppliesShop.com",
+		"_ID" : "LLD7NUOEII20E7P2OFFRQB"
+	},
+	{
+		"Abbreviation" : "-Glodan",
+		"VendorName" : "Glodan",
+		"_ID" : "YQS77MEM9VK98DKZWUWXHO"
+	},
+	{
+		"Abbreviation" : "OVERNIGHTLINE",
+		"VendorName" : "Overnightline",
+		"_ID" : "G1OJWWNFRQ72Y3KG8T65OL"
+	},
+	{
+		"Abbreviation" : "SYLVANSTUDIO",
+		"VendorName" : "Sylvan Studio",
+		"_ID" : "ODKFD4UKJ70YOSL0Z5VNKJ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Hoop Master \rMidwest Products, Inc.",
+		"_ID" : "YQS77MEM9VK98DOTQBVMIZ"
+	},
+	{
+		"Abbreviation" : "WILLBEE",
+		"VendorName" : "Willbee",
+		"_ID" : "G1OJWWNFRQ72Y3OA29N37D"
+	},
+	{
+		"Abbreviation" : "BESTPROMOTIONAL/HPG",
+		"VendorName" : "Best Promotional (HPG)",
+		"_ID" : "G1OJWWNFR53BU27482KV4T"
+	},
+	{
+		"Abbreviation" : "USAKAYDENPROMOGROUP",
+		"VendorName" : "USA Kayden Promo Group Inc.",
+		"_ID" : "G1OJWWNFR53BU28E5WDBGV"
+	},
+	{
+		"Abbreviation" : "COLMAN",
+		"VendorName" : "Colman & Co.",
+		"_ID" : "YQS77MEM9VK98DTXHMWSA7"
+	},
+	{
+		"Abbreviation" : "-WORDART",
+		"VendorName" : "WordArt.com",
+		"_ID" : "YHOH6EISXJXHY4G3WOG6QE"
+	},
+	{
+		"Abbreviation" : "PLAYINGCARDS",
+		"VendorName" : "Playing Cards on Demand",
+		"_ID" : "G1OJWWNFRQ72Y3UNRE6CM7"
+	},
+	{
+		"Abbreviation" : "COREGIFT",
+		"VendorName" : "Core Gift Promo",
+		"_ID" : "G1OJWWNFRQ72Y3VXP8GXNG"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Acuity Finishing",
+		"_ID" : "H41UC2XAS2O6W20L50VTWZ"
+	},
+	{
+		"Abbreviation" : "LUNGSAL",
+		"VendorName" : "Lungsal",
+		"_ID" : "G1OJWWNFRQ72Y3YHKW2C7W"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Filing.com",
+		"_ID" : "LLD7NUOEII20E86XTZI2U6"
+	},
+	{
+		"Abbreviation" : "NAPCO",
+		"VendorName" : "NAPCO",
+		"_ID" : "RJ01AZHUH7ZEHNZHZ1MLYO"
+	},
+	{
+		"Abbreviation" : "-METROPAK",
+		"VendorName" : "Metropak",
+		"_ID" : "G1OJWWNFRQ72Y42BED3O4Z"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Hoop Tech",
+		"_ID" : "YQS77MEM9VK98E5EY2JBOQ"
+	},
+	{
+		"Abbreviation" : "-KOALA",
+		"VendorName" : "Koala Gift Inc",
+		"_ID" : "G1OJWWNFRQ72Y44VA0C3N1"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "YETI",
+		"_ID" : "ODKFD4UKILX7KRN08C9DVX"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Signs By Tomorrow\r",
+		"_ID" : "LLD7NUOEII20E8ELGXV98K"
+	},
+	{
+		"Abbreviation" : "-JOMAR",
+		"VendorName" : "Jomar Industries Inc",
+		"_ID" : "G1OJWWNFR53BU2RJ9AM9N5"
+	},
+	{
+		"Abbreviation" : "-SEVILLE",
+		"VendorName" : "Seville Gear",
+		"_ID" : "G1OJWWNFRQ72Y4B8Z54VCZ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "All Stitch",
+		"_ID" : "LLD7NUOEJ35RIA2509A989"
+	},
+	{
+		"Abbreviation" : "-ANNOUNCEMENTCONVERTERS",
+		"VendorName" : "Announcement Converters INC",
+		"_ID" : "LLD7NUOEJ35RIA3EY2WRUN"
+	},
+	{
+		"Abbreviation" : "JPCOOKE",
+		"VendorName" : "J.P. Cooke",
+		"_ID" : "1B4KNZF917S32RGDMFXTKR5"
+	},
+	{
+		"Abbreviation" : "ADMATCHCORPORATION",
+		"VendorName" : "Admatch Corporation",
+		"_ID" : "1M4VA9Q3O5D4R7M4PVN1UEL"
+	},
+	{
+		"Abbreviation" : "-POLYMERSHAPES",
+		"VendorName" : "PolymerShapes",
+		"_ID" : "LLD7NUOEJ35RIA8IPEJ8IH"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Logo Jet",
+		"_ID" : "OLCQYOC69BAU4HWJSEDON"
+	},
+	{
+		"Abbreviation" : "CALICO",
+		"VendorName" : "Calico",
+		"_ID" : "1M4VA9Q3O5D4R7MB3KRXTKM"
+	},
+	{
+		"Abbreviation" : "-PELMANUFACTURING",
+		"VendorName" : "Pel Manufacturing",
+		"_ID" : "LLD7NUOEII20E8V6OP53I3"
+	},
+	{
+		"Abbreviation" : "-PRINTGRIP",
+		"VendorName" : "Print-Grip.com",
+		"_ID" : "LLD7NUOEII20E8XQKC7WXW"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Overstock.com",
+		"_ID" : "ODKFD4UKILX7KS8P7EOSMS"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Shell & Son's Sharpening",
+		"_ID" : "LLD7NUOEII20E90AFZS5V1"
+	},
+	{
+		"Abbreviation" : "-WW",
+		"VendorName" : "WonderWink",
+		"_ID" : "SU53DDNARF07H2ERQ0GEIZ"
+	},
+	{
+		"Abbreviation" : "AGASFLAGSBANNERSANDCAPS",
+		"VendorName" : "AGAS Flags, Banners and Caps",
+		"_ID" : "1M4VA9Q3O5D4R7MLB3DIFP2"
+	},
+	{
+		"Abbreviation" : "-GraphicsArtsEquipment",
+		"VendorName" : "Graphics Arts Equipment",
+		"_ID" : "LLD7NUOEII20E95E7A4EAZ"
+	},
+	{
+		"Abbreviation" : "AURABADGECO",
+		"VendorName" : "Aura Badge Co.",
+		"_ID" : "1M4VA9Q3O5D4R7MNUZ0LHOS"
+	},
+	{
+		"Abbreviation" : "LAURELVALLEYGRAPHICS",
+		"VendorName" : "Laurel Valley Graphics",
+		"_ID" : "G1TO6SUAY8FDPPE96Y8IQI"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "My Promo Partner",
+		"_ID" : "1M4VA9Q3O5D4R7MQEUO9EBS"
+	},
+	{
+		"Abbreviation" : "-Shoplet",
+		"VendorName" : "Shoplet.com",
+		"_ID" : "LLD7NUOEII20E9AHYKX4SC"
+	},
+	{
+		"Abbreviation" : "CASTELLI",
+		"VendorName" : "Castelli Div of The Magnet Group",
+		"_ID" : "1M4VA9Q3O5Y8IBOBEICP5JY"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "S H Enterprises Online Inc.",
+		"_ID" : "1M4VA9Q3O5Y8IBOCOG6BKWH"
+	},
+	{
+		"Abbreviation" : "STORMDUDS",
+		"VendorName" : "Storm Duds Raingear",
+		"_ID" : "1M4VA9Q3O5Y8IBODYE03QM5"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "OVS Industrial Knives",
+		"_ID" : "LLD7NUOEJ35RIAY1HWO5VA"
+	},
+	{
+		"Abbreviation" : "PENNGLOBAL",
+		"VendorName" : "Penn Global Signs & Graphics",
+		"_ID" : "SYDVUJ4CXMFP4DRKVWP501"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Sarah R. Barnes Web Hosting",
+		"_ID" : "OLCQYOC6UF1Y6SEZYF9Q6"
+	},
+	{
+		"Abbreviation" : "BULLSTEEL",
+		"VendorName" : "Bull Steel",
+		"_ID" : "SYDVUJ4CY7JG8FCKJKUZZT"
+	},
+	{
+		"Abbreviation" : "-HITPAW",
+		"VendorName" : "HitPaw",
+		"_ID" : "YHOH6EISWYTQU4J3EU8RTQ"
+	},
+	{
+		"Abbreviation" : "FULLDESIGNS",
+		"VendorName" : "Full Designs",
+		"_ID" : "1M4VA9Q3O5D4R7N4G6S0PM5"
+	},
+	{
+		"Abbreviation" : "CENTURYPIONEER",
+		"VendorName" : "Century Pioneer Promos Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBOO5WMBBGV"
+	},
+	{
+		"Abbreviation" : "GALAXY",
+		"VendorName" : "Galaxy - More Than Balloons",
+		"_ID" : "1M4VA9Q3O5Y8IBOPFUFZOP0"
+	},
+	{
+		"Abbreviation" : "EQUIPMENTZONE",
+		"VendorName" : "Equipment Zone",
+		"_ID" : "OLCQYOC6UF1Y702MX9CXE"
+	},
+	{
+		"Abbreviation" : "GYFORD",
+		"VendorName" : "Gyford Decor Standoff Systems",
+		"_ID" : "SYDVUJ4CY7JG8FK86JUTLU"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Headlight Experts",
+		"_ID" : "LLD7NUOEJ35RIBC2U02O9K"
+	},
+	{
+		"Abbreviation" : "SAFETYGEARPRO",
+		"VendorName" : "Safety Gear Pro",
+		"_ID" : "1M4VA9Q3O5Y8IBOUJLR02K5"
+	},
+	{
+		"Abbreviation" : "LOGOMATS",
+		"VendorName" : "Logo Mats, LLC",
+		"_ID" : "1M4VA9Q3O5Y8IBOVTJKW786"
+	},
+	{
+		"Abbreviation" : "RTMARKETING",
+		"VendorName" : "RT Marketing",
+		"_ID" : "1M4VA9Q3O5Y8IBOX3HELUQ2"
+	},
+	{
+		"Abbreviation" : "OZARKGAMES",
+		"VendorName" : "Ozark Games",
+		"_ID" : "1M4VA9Q3O5Y8IBOYDF81EP1"
+	},
+	{
+		"Abbreviation" : "COMPASSINDUSTRIESINC",
+		"VendorName" : "Compass Industries Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBOZND1R1OP"
+	},
+	{
+		"Abbreviation" : "TheFastener",
+		"VendorName" : "The Fastener Stop",
+		"_ID" : "ODKFD4UKJ70YOUTF67D7QZ"
+	},
+	{
+		"Abbreviation" : "BRANDINGYOURBRANDINC",
+		"VendorName" : "Branding Your Brand Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBP278PJ13G"
+	},
+	{
+		"Abbreviation" : "PATTERNS",
+		"VendorName" : "Patterns LLC",
+		"_ID" : "OLCQYOC7FIT28V9T7RBDA"
+	},
+	{
+		"Abbreviation" : "DICKSSPORTINGGOODS",
+		"VendorName" : "Dick's Sporting Goods (Westmoreland)",
+		"_ID" : "ODKFD4UKJ70YOUX8ZOG1RH"
+	},
+	{
+		"Abbreviation" : "PAYNEPUBLISHERS",
+		"VendorName" : "Payne Publishers Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBP7B002CT4"
+	},
+	{
+		"Abbreviation" : "COTTONLOVE",
+		"VendorName" : "Cotton Love",
+		"_ID" : "1M4VA9Q3O5Y8IBP8KXTHSMO"
+	},
+	{
+		"Abbreviation" : "VISUALTEXTILERESOURCE",
+		"VendorName" : "Visual Textile Resource",
+		"_ID" : "1M4VA9Q3O5Y8IBP9UVN04HW"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "ScreenPrinting.com",
+		"_ID" : "LLD7NUOEJ35RIBTXZJJ7YV"
+	},
+	{
+		"Abbreviation" : "-Neverthelessscreenprinting",
+		"VendorName" : "Neverthelessscreenprintingsupply.com",
+		"_ID" : "LLD7NUOEJ35RIBV7XCYAU7"
+	},
+	{
+		"Abbreviation" : "TCP",
+		"VendorName" : "Triple Crown Products",
+		"_ID" : "12GY98UIWXRIDA0OKSIQH8N"
+	},
+	{
+		"Abbreviation" : "ID",
+		"VendorName" : "Ignition Drawing",
+		"_ID" : "12GY98UIWXRIDA0PUQC5J9X"
+	},
+	{
+		"Abbreviation" : "USADigitizers",
+		"VendorName" : "USA Digitizers",
+		"_ID" : "12GY98UIWXRIDA0R4O5KLJH"
+	},
+	{
+		"Abbreviation" : "DISTINCTIVEBOOKBINDING",
+		"VendorName" : "Distinctive Bookbinding",
+		"_ID" : "G1TO6SUAYTJ4TS7WQI8IDB"
+	},
+	{
+		"Abbreviation" : "CAPAMERICA",
+		"VendorName" : "Cap America",
+		"_ID" : "1M4VA9Q3O5D4R7O1MM7QJLL"
+	},
+	{
+		"Abbreviation" : "JASPERPROMOTIONCORP",
+		"VendorName" : "Jasper Promotion Corp",
+		"_ID" : "1M4VA9Q3O5Y8IBPMM9VE8S4"
+	},
+	{
+		"Abbreviation" : "FLYERSOURCING",
+		"VendorName" : "Flyer Sourcing Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBPNW7PUBZM"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Ecofreen Co., LTD.",
+		"_ID" : "1M4VA9Q3O5Y8IBPP65JKB7Q"
+	},
+	{
+		"Abbreviation" : "MAGNETAMERICA",
+		"VendorName" : "Magnet America",
+		"_ID" : "1M4VA9Q3O5Y8IBPQG3CZD1P"
+	},
+	{
+		"Abbreviation" : "WIRED4SIGNS",
+		"VendorName" : "Wired4Signs - W4S",
+		"_ID" : "NUCVWY6645QBQ97VESPHSM"
+	},
+	{
+		"Abbreviation" : "-RYOBI",
+		"VendorName" : "Ryobi Press Parts",
+		"_ID" : "LLD7NUOEII20EATDD2ZD50"
+	},
+	{
+		"Abbreviation" : "VALUEGIFTS",
+		"VendorName" : "Value Gifts Corp",
+		"_ID" : "1M4VA9Q3O5Y8IBPU9WUBG3H"
+	},
+	{
+		"Abbreviation" : "PROMOONE",
+		"VendorName" : "Promo One Inc.",
+		"_ID" : "1M4VA9Q3O5Y8IBPVJUNSIAC"
+	},
+	{
+		"Abbreviation" : "AGRAFFESINNOVATIONLLC",
+		"VendorName" : "Agraffes Innovation LLC",
+		"_ID" : "1M4VA9Q3O5Y8IBPWTSHKD6Z"
+	},
+	{
+		"Abbreviation" : "SPIRITSOX",
+		"VendorName" : "Spirit Sox USA, LLC",
+		"_ID" : "1M4VA9Q3O5D4R7OFNYAKQDE"
+	},
+	{
+		"Abbreviation" : "ANYTIMEPROMO",
+		"VendorName" : "Anytime Promo Inc.",
+		"_ID" : "1M4VA9Q3O5D4R7OGXW4ANO3"
+	},
+	{
+		"Abbreviation" : "WORLDWIDEPROMOTIONAL",
+		"VendorName" : "Worldwide Promotional Solutions",
+		"_ID" : "1M4VA9Q3O5D4R7OI7TXWZ37"
+	},
+	{
+		"Abbreviation" : "DAVIDASHKENAZ",
+		"VendorName" : "David Ashkenaz",
+		"_ID" : "OLCQYOC69BAU6SUMF6K9E"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Douglas Company, Inc.",
+		"_ID" : "1M4VA9Q3O5Y8IBQ37HLOLAI"
+	},
+	{
+		"Abbreviation" : "SWISSGEAR",
+		"VendorName" : "Swissgear - Wenger",
+		"_ID" : "G1OJWWNFR53BU5GIO0PZFE"
+	},
+	{
+		"Abbreviation" : "-CLEANITSUPPLIES",
+		"VendorName" : "Cleanitsupplies.com",
+		"_ID" : "LLD7NUOEJ35RICPUH5GCPZ"
+	},
+	{
+		"Abbreviation" : "-ROSMINI",
+		"VendorName" : "Rosmini Graphics",
+		"_ID" : "LLD7NUOEJ35RICR4EZ8NIW"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "GoVets.com",
+		"_ID" : "LLD7NUOEJ35RICSECSV6TG"
+	},
+	{
+		"Abbreviation" : "PROMOPETWOVIN",
+		"VendorName" : "Promopet / Wovin Brands",
+		"_ID" : "1M4VA9Q3O5Y8IBQAV4JLHCN"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "LLD7NUOEJ35RICUY8G7KQI"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Shelfhardwarestore.com",
+		"_ID" : "LLD7NUOEJ35RICW869MMLF"
+	},
+	{
+		"Abbreviation" : "HIGHCALIBERLINEUSA",
+		"VendorName" : "High Caliber Line USA",
+		"_ID" : "1M4VA9Q3O5Y8IBQEOY01QVM"
+	},
+	{
+		"Abbreviation" : "DEBCO/HPG",
+		"VendorName" : "Debco / HPG",
+		"_ID" : "1M4VA9Q3O5D4R7OXJ3TGG09"
+	},
+	{
+		"Abbreviation" : "PORTWEST",
+		"VendorName" : "Portwest",
+		"_ID" : "G1OJWWNFRQ72Y7AFWH2Z9H"
+	},
+	{
+		"Abbreviation" : "POPL (PCNA)",
+		"VendorName" : "Popl (PCNA)",
+		"_ID" : "1M4VA9Q3O5D4R7P02ZI1N7D"
+	},
+	{
+		"Abbreviation" : "AMERICANGIFTSINC",
+		"VendorName" : "American Gifts Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBQJSPD5S6W"
+	},
+	{
+		"Abbreviation" : "STARHATS&EMBROIDERY",
+		"VendorName" : "Star Hats & Embroidery",
+		"_ID" : "G1OJWWNFRQ72Y7E9PZTRR5"
+	},
+	{
+		"Abbreviation" : "JOSTENS",
+		"VendorName" : "Jostens Inc.",
+		"_ID" : "1M4VA9Q3O5Y8IBQMCL13398"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Deb's Threads",
+		"_ID" : "OLCQYOC69BAU7EJLHL6UT"
+	},
+	{
+		"Abbreviation" : "RUSHSERVICE",
+		"VendorName" : "Rush Service",
+		"_ID" : "1M4VA9Q3O5Y8IBQOWGOBO5Z"
+	},
+	{
+		"Abbreviation" : "-LOWES",
+		"VendorName" : "Lowe's",
+		"_ID" : "1GL0NXISGE7AKLBENCZCUD7"
+	},
+	{
+		"Abbreviation" : "EMT",
+		"VendorName" : "EMT",
+		"_ID" : "1M4VA9Q3O5Y8IBQRGCCX83M"
+	},
+	{
+		"Abbreviation" : "AMERCALENDARCO",
+		"VendorName" : "American Calendar Co",
+		"_ID" : "1M4VA9Q3O5Y8IBQSQA6CCDS"
+	},
+	{
+		"Abbreviation" : "EVERYDAYPLASTICS",
+		"VendorName" : "Everyday Plastics",
+		"_ID" : "1GL0NXISGESEBPD3GU4VBV7"
+	},
+	{
+		"Abbreviation" : "THRESHOLDSECURITY",
+		"VendorName" : "Threshold Security",
+		"_ID" : "H41UC2XAS2O6W5UEM8PB7M"
+	},
+	{
+		"Abbreviation" : "BNI",
+		"VendorName" : "BNI - Inner Circle",
+		"_ID" : "1GL0NXISGESEBPD8KLFVNRV"
+	},
+	{
+		"Abbreviation" : "TWINCITYKNITTING",
+		"VendorName" : "Twin City Knitting (TCK)",
+		"_ID" : "1M4VA9Q3O5Y8IBR2XSRS5TH"
+	},
+	{
+		"Abbreviation" : "KEYSTONE-EPILOG",
+		"VendorName" : "Keystone Prototyping Solutions",
+		"_ID" : "OLCQYOC7FIT2AW0DA6KWG"
+	},
+	{
+		"Abbreviation" : "PROMOSMART",
+		"VendorName" : "Promosmart Inc.",
+		"_ID" : "1M4VA9Q3O5D4R7POBU8EK8A"
+	},
+	{
+		"Abbreviation" : "TWP",
+		"VendorName" : "Tiffany Whitaker Photography",
+		"_ID" : "1GL0NXISGESEBPDG88DVKWM"
+	},
+	{
+		"Abbreviation" : "SVG",
+		"VendorName" : "SVG HUBS",
+		"_ID" : "H41UC2XAS2O6W6760GXMMG"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "YHOH6EISXJXHY8T2H8XXZM"
+	},
+	{
+		"Abbreviation" : "TRANSLATED",
+		"VendorName" : "translated.",
+		"_ID" : "H41UC2XAS2O6W6AZTXALP8"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "H41UC2XAS2O6W6C9RQPNLC"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "LLD7NUOEJ35RIDZSAW0W8R"
+	},
+	{
+		"Abbreviation" : "Terraslate",
+		"VendorName" : "Terraslatepaper.com",
+		"_ID" : "LLD7NUOEJ35RIE128PFY2X"
+	},
+	{
+		"Abbreviation" : "-KIAPARTS",
+		"VendorName" : "Kiapartsnow.comNA",
+		"_ID" : "LLD7NUOEJ35RIE2C6IVFYC"
+	},
+	{
+		"Abbreviation" : "UBIX",
+		"VendorName" : "Ubix Now",
+		"_ID" : "1M4VA9Q3O5D4R7Q2D68VI4Q"
+	},
+	{
+		"Abbreviation" : "DAYSTARAPPAREL",
+		"VendorName" : "DayStar Apparel",
+		"_ID" : "1M4VA9Q3O5Y8IBRM2W37ODO"
+	},
+	{
+		"Abbreviation" : "DUNHAMSSPORTS",
+		"VendorName" : "Dunham's Sports",
+		"_ID" : "ODKFD4UKILX7KVXEX7P6IP"
+	},
+	{
+		"Abbreviation" : "ALLIEDBINDERS",
+		"VendorName" : "Allied Binders",
+		"_ID" : "H41UC2XAS2O6W6L7CH9C8C"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "H41UC2XAS2O6W6MHAAOE9M"
+	},
+	{
+		"Abbreviation" : "SCPROMO",
+		"VendorName" : "SC Promo Inc",
+		"_ID" : "1M4VA9Q3O5D4R7Q8QVDG0LA"
+	},
+	{
+		"Abbreviation" : "PREMIERIMAGING",
+		"VendorName" : "Premier Imaging Inc",
+		"_ID" : "1GL0NXISGESEBPDZDBPMEYJ"
+	},
+	{
+		"Abbreviation" : "APEXTRANSFERS",
+		"VendorName" : "Apex Transfers",
+		"_ID" : "F44V2FGAJ4V98W1MG2LT7Y"
+	},
+	{
+		"Abbreviation" : "-SQTOOL",
+		"VendorName" : "S.Q. Tool & Cutter Grinding",
+		"_ID" : "LLD7NUOEJ35RIEDTMY1L37"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "LLD7NUOEJ35RIEF3KRIGND"
+	},
+	{
+		"Abbreviation" : "-CERTIFIEDLIFTSPECIALISTS",
+		"VendorName" : "Certified Lift Services",
+		"_ID" : "LLD7NUOEJ35RIEGDIKXIH8"
+	},
+	{
+		"Abbreviation" : "BRIGHTERPROMOTIONSINC",
+		"VendorName" : "Brighter Promotions Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBRYUAC2WCF"
+	},
+	{
+		"Abbreviation" : "-ETSY",
+		"VendorName" : "Etsy",
+		"_ID" : "YHOH6EISWYTQU7XLM1YBK0"
+	},
+	{
+		"Abbreviation" : "LANDWAY",
+		"VendorName" : "Landway",
+		"_ID" : "F9TNTORCRU1C089WTG5X4P"
+	},
+	{
+		"Abbreviation" : "RISCH",
+		"VendorName" : "Risch Inc",
+		"_ID" : "1M4VA9Q3O5D4R7QLI9M1ULM"
+	},
+	{
+		"Abbreviation" : "-SOLUTIONSFORSCREENPRINTERS",
+		"VendorName" : "Solutions For Screen Printers",
+		"_ID" : "YHOH6EISWYTQU82PDC51HO"
+	},
+	{
+		"Abbreviation" : "ADPROSPORTS",
+		"VendorName" : "Adpro Sports",
+		"_ID" : "G1OJWWNFRQ72Y8ZP035M79"
+	},
+	{
+		"Abbreviation" : "RALLYHOUSE",
+		"VendorName" : "Rally House",
+		"_ID" : "G1OJWWNFRQ72Y90YXXHNAM"
+	},
+	{
+		"Abbreviation" : "-HAMRICK",
+		"VendorName" : "Hamrick Software",
+		"_ID" : "YHOH6EISWYTQU87T4NM3YZ"
+	},
+	{
+		"Abbreviation" : "WISEBUSINESSFORMS",
+		"VendorName" : "Wise Business Forms",
+		"_ID" : "LLD7NUOEII20EDBZ2OE304"
+	},
+	{
+		"Abbreviation" : "SIGNSTAT",
+		"VendorName" : "Signstat",
+		"_ID" : "1GL0NXISGE7AKLD3WGK0QVO"
+	},
+	{
+		"Abbreviation" : "DIGITEMB",
+		"VendorName" : "DigitEMB",
+		"_ID" : "G1OJWWNFRQ72Y99WIPDVD6"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "1M4VA9Q3O5Y8IBSKJ9DF9M9"
+	},
+	{
+		"Abbreviation" : "UNIVERSEPROMOTIONINC",
+		"VendorName" : "Universe Promotion Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBSLT76UBKW"
+	},
+	{
+		"Abbreviation" : "-TECHSUPPORTPITTSBURGH",
+		"VendorName" : "Tech Support Pittsburgh",
+		"_ID" : "LLD7NUOEII20EDNGJ2NAO9"
+	},
+	{
+		"Abbreviation" : "-OPENAI",
+		"VendorName" : "Open AI",
+		"_ID" : "YHOH6EISWYTQU8LUGPY2A5"
+	},
+	{
+		"Abbreviation" : "SRG",
+		"VendorName" : "SRG (St. Regis Group)",
+		"_ID" : "ODKFD4UKJ70YOYI4W0BUGN"
+	},
+	{
+		"Abbreviation" : "SPOTLESSSOLUTIONS",
+		"VendorName" : "Spotless Solutions",
+		"_ID" : "1GL0NXISGE7AKLDFDX0DOWS"
+	},
+	{
+		"Abbreviation" : "FLOORMATSHOP",
+		"VendorName" : "FloorMatShop",
+		"_ID" : "1GL0NXISGE7AKLDGNUU2H8Q"
+	},
+	{
+		"Abbreviation" : "WILSONSPORTINGGOODS",
+		"VendorName" : "Wilson Sporting Goods",
+		"_ID" : "OLCQYOC7FIT2CL9GW90DU"
+	},
+	{
+		"Abbreviation" : "BIGCHECKSTORE",
+		"VendorName" : "Big Check Store.com",
+		"_ID" : "1GL0NXISGE7AKLDJ7QIFRSH"
+	},
+	{
+		"Abbreviation" : "-STSINKS",
+		"VendorName" : "STS Inks",
+		"_ID" : "F9TNTORCT08U8C5EXCT8IM"
+	},
+	{
+		"Abbreviation" : "-EXTRACTA",
+		"VendorName" : "Extracta.ai",
+		"_ID" : "YHOH6EISXJXHYAEHREUDDN"
+	},
+	{
+		"Abbreviation" : "PROLOOK",
+		"VendorName" : "ProLook",
+		"_ID" : "OLCQYOC5O7JQ88BTYPEFL"
+	},
+	{
+		"Abbreviation" : "-TMS",
+		"VendorName" : "The Map Shop",
+		"_ID" : "1GL0NXISGE7AKLDPLFNW4BX"
+	},
+	{
+		"Abbreviation" : "-STAPLES",
+		"VendorName" : "Staples Business",
+		"_ID" : "LLD7NUOEII20EE2RT2GCY9"
+	},
+	{
+		"Abbreviation" : "NT",
+		"VendorName" : "Natural Trends",
+		"_ID" : "1M4VA9Q3O5D4R7RL8KTDJFQ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "G1TO6SUAY8FDPUBMSR4GTL"
+	},
+	{
+		"Abbreviation" : "-STAPLES.COM",
+		"VendorName" : "Staples.com",
+		"_ID" : "F9TNTORCT08U8CECI5EVJP"
+	},
+	{
+		"Abbreviation" : "PENNANT",
+		"VendorName" : "Pennant Sportswear",
+		"_ID" : "G1OJWWNFR53BU8I9H2T9YO"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "",
+		"_ID" : "G1TO6SUAY8FDPUFGM8O5OZ"
+	},
+	{
+		"Abbreviation" : "-POPCO",
+		"VendorName" : "Popco",
+		"_ID" : "1GL0NXISGESEBPFGYSGNW20"
+	},
+	{
+		"Abbreviation" : "BANDANNAPROMOTIONS",
+		"VendorName" : "Bandanna Promotions By Caro-Line",
+		"_ID" : "1M4VA9Q3O5D4R7RSW7RMZ40"
+	},
+	{
+		"Abbreviation" : "PEPCOPOMS",
+		"VendorName" : "Pepco Poms",
+		"_ID" : "1M4VA9Q3O5D4R7RU65L2AJI"
+	},
+	{
+		"Abbreviation" : "HOPETREEPROMOS",
+		"VendorName" : "Hope Tree Promos",
+		"_ID" : "1M4VA9Q3O5D4R7RVG3EQ6R3"
+	},
+	{
+		"Abbreviation" : "PENTEL",
+		"VendorName" : "Pentel of America Ltd",
+		"_ID" : "1M4VA9Q3O5Y8IBTF5T8ZE9V"
+	},
+	{
+		"Abbreviation" : "UNIPRINT",
+		"VendorName" : "Uniprint Inc",
+		"_ID" : "1M4VA9Q3O5Y8IBTK9KJ0TK0"
+	},
+	{
+		"Abbreviation" : "MAXBALLOONS",
+		"VendorName" : "Max Balloons",
+		"_ID" : "1M4VA9Q3O5Y8IBTO3DZMS45"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Trinity Home Services LLC",
+		"_ID" : "1GL0NXISGE7AKLEDUAAQXU5"
+	},
+	{
+		"Abbreviation" : "ANTIGUA",
+		"VendorName" : "Antigua",
+		"_ID" : "F44V2FGAHYNR0UXNMMY7KA"
+	},
+	{
+		"Abbreviation" : "GIFTRIPPLEPROMOS",
+		"VendorName" : "Giftripple Promos Inc",
+		"_ID" : "1M4VA9Q3O5D4R7S9HFG6I7Z"
+	},
+	{
+		"Abbreviation" : "NEXUSIDENTITY",
+		"VendorName" : "Nexus Identity",
+		"_ID" : "1M4VA9Q3O5D4R7SARDAMGGK"
+	},
+	{
+		"Abbreviation" : "BCGHPG",
+		"VendorName" : "BCG Creations HPG",
+		"_ID" : "1M4VA9Q3O5D4R7SC1B45KM6"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Chemical Solvents, Inc.",
+		"_ID" : "LLD7NUOEJ35RIGEK72084Z"
+	},
+	{
+		"Abbreviation" : "-ENVELOPESUPESTORE",
+		"VendorName" : "Envelope SuperStore",
+		"_ID" : "F9TNTORCT08U8D558H3MXE"
+	},
+	{
+		"Abbreviation" : "Texmac",
+		"VendorName" : "Texmac Direct ",
+		"_ID" : "LLD7NUOEJ35RIGH42PKC2K"
+	},
+	{
+		"Abbreviation" : "SAGE",
+		"VendorName" : "SAGE",
+		"_ID" : "1M4VA9Q3O5D4R7SIF08VW0O"
+	},
+	{
+		"Abbreviation" : "PERYELLISINTERNATIONAL",
+		"VendorName" : "Pery Ellis International",
+		"_ID" : "1M4VA9Q3O5D4R7SJOY3G2BC"
+	},
+	{
+		"Abbreviation" : "-OFFICESUPPLY",
+		"VendorName" : "Office Supply",
+		"_ID" : "F9TNTORCT08U8DBIXLWD9F"
+	},
+	{
+		"Abbreviation" : "BLUEURSA",
+		"VendorName" : "Blue Ursa",
+		"_ID" : "1M4VA9Q3O5D4R7SM8TQQC3X"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Peninsula Glass Company",
+		"_ID" : "1GL0NXISGE7AKLEUFI2LEWQ"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Veritiv Parts & Equipment Repair",
+		"_ID" : "LLD7NUOEII20EF7LVHPFAC"
+	},
+	{
+		"Abbreviation" : "",
+		"VendorName" : "Marking Services, Inc.",
+		"_ID" : "1GL0NXISGESEBPGFF5R2IIU"
+	},
+	{
+		"Abbreviation" : "MIDUSASUPPLY",
+		"VendorName" : "Mid USA Supply LLC",
+		"_ID" : "G1TO6SUAY8FDPVGGV62XVK"
+	}
+]

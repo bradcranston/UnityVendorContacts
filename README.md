@@ -21,5 +21,19 @@ It's a template file, so you can use to start other projects.
 
 At this point you should see the web viewer on the layout load up with the HTML and JavaScript here. Edit the JavaScript or the HTML and you'll see the render in the web viewer update.
 
+## FileMaker Data Injection (Vendor JSON)
+Use this calculation when setting the Web Viewer content so vendor data is injected into the `window.e=[]` placeholder:
+
+```filemaker
+Let ( [
+	data = ExecuteSQL ( "select \"asJSONList\" from \"Vendor\" where \"_ID\" = ?" ; "" ; "" ; Vendor::_ID ) ;
+	html = ExecuteSQL ( "select \"HTML\" from \"HTML\" where \"Name\" = ?" ; "" ; "" ; "VendorContacts" )
+] ;
+	Substitute ( html ; "window.e=[]" ; "window.e=" & data )
+)
+```
+
+If your SQL returns a single object instead of a JSON array, this widget still handles it.
+
 ## Use this kit
 Now you're ready to use this kit to create awesome JS widgets.

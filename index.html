@@ -6,43 +6,197 @@
     <style>
       @import "./src/style.css";
     </style>
-    <title>Vendor Contacts</title>
+    <title>Vendor Profile</title>
   </head>
   <body>
     <div id="app">
-      <div class="toolbar">
-        <div class="toolbar-left">
-          <h1 class="page-title">Contacts</h1>
+      <section class="top-grid">
+        <div class="field-block">
+          <div class="field-label">Vendor Name</div>
+          <div id="vendor-name" class="field-value vendor-editable" contenteditable="true" data-vendor-field="VendorName"></div>
+          <div id="approval-required" class="sub-toggle"></div>
         </div>
-        <div class="toolbar-right">
-          <button id="new-row-btn" class="new-row-btn" title="Add new row">+</button>
-        </div>
-      </div>
 
-      <div class="table-container">
-        <table id="line-items-table" class="line-items-table">
-          <thead>
-            <tr>
-              <th class="col-name">Name</th>
-              <th class="col-department">Department</th>
-              <th class="col-phone">Phone</th>
-              <th class="col-email">Email</th>
-              <th class="col-delete"></th>
-            </tr>
-          </thead>
-          <tbody id="table-body">
-          </tbody>
-        </table>
-        
-        <div id="empty-state" class="empty-state">
-          <p>No contacts to display</p>
+        <div class="field-block">
+          <div class="field-label">Vendor Address</div>
+          <div id="vendor-address" class="field-value multiline vendor-editable" contenteditable="true" data-vendor-field="VendorAddress"></div>
+        </div>
+
+        <div class="field-block small">
+          <div class="field-label">Account Number</div>
+          <div id="account-number" class="field-value vendor-editable" contenteditable="true" data-vendor-field="AccountNumber"></div>
+        </div>
+
+        <div class="field-block small">
+          <div class="field-label">Abbreviation</div>
+          <div id="abbreviation" class="field-value vendor-editable" contenteditable="true" data-vendor-field="Abbreviation"></div>
+        </div>
+
+        <div class="field-block status-block">
+          <div class="field-label">Status</div>
+          <select id="status" class="status-select" aria-label="Status">
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+            <option value="Review">Review</option>
+          </select>
+        </div>
+
+        <div class="field-block status-block">
+          <div class="field-label">Default Type</div>
+          <select id="default-type" class="status-select" aria-label="Default Type">
+            <option value=""></option>
+            <option value="Standard">Standard</option>
+            <option value="Apparel">Apparel</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="secondary-grid">
+        <div class="field-block">
+          <div class="field-label">Preferred Payment</div>
+          <div id="preferred-payment" class="field-value vendor-editable" contenteditable="true" data-vendor-field="PreferredPayment"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Note</div>
+          <div id="note-other" class="field-value multiline vendor-editable" contenteditable="true" data-vendor-field="NoteOther"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Phone</div>
+          <div id="phone" class="field-value vendor-editable" contenteditable="true" data-vendor-field="Phone"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Fax</div>
+          <div id="fax" class="field-value vendor-editable" contenteditable="true" data-vendor-field="Fax"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Email</div>
+          <div id="email" class="field-value vendor-editable" contenteditable="true" data-vendor-field="Email"></div>
+        </div>
+      </section>
+
+      <section class="contacts-panel">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <h1 class="page-title">Contacts</h1>
+          </div>
+          <div class="toolbar-right">
+            <button id="new-row-btn" class="new-row-btn" title="Add new contact">+</button>
+          </div>
+        </div>
+
+        <div class="table-container">
+          <table id="line-items-table" class="line-items-table">
+            <thead>
+              <tr>
+                <th class="col-drag"><span class="sr-only">Reorder</span></th>
+                <th class="col-name">Name</th>
+                <th class="col-department">Department</th>
+                <th class="col-phone">Phone</th>
+                <th class="col-email">Email</th>
+                <th class="col-delete"></th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+
+          <div id="empty-state" class="empty-state">
+            <p>No contacts to display</p>
+          </div>
+
+          <div id="loading-state" class="loading-state">
+            <p>Loading contacts...</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="field-block">
+          <div class="field-label">Login</div>
+          <div id="username" class="field-value vendor-editable" contenteditable="true" data-vendor-field="UserName"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Password</div>
+          <div id="password" class="field-value vendor-editable" contenteditable="true" data-vendor-field="Password"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">Member of wepromo</div>
+          <div id="wepromo-membership" class="field-value checkbox-field"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">wepromo Discount</div>
+          <div id="wepromo-discount" class="field-value vendor-editable" contenteditable="true" data-vendor-field="WePromoDiscount"></div>
+        </div>
+
+
+
+        <div class="field-block">
+          <div class="field-label">Member of PromoEQP</div>
+          <div id="promoeqp-membership" class="field-value checkbox-field"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">PromoEQP Discount</div>
+          <div id="promoeqp-discount" class="field-value vendor-editable" contenteditable="true" data-vendor-field="PromoEQPDiscount"></div>
+        </div>
+
+                <div class="field-block">
+          <div class="field-label">SAGE #</div>
+          <div id="sage-number" class="field-value vendor-editable" contenteditable="true" data-vendor-field="SAGENumber"></div>
+        </div>
+
+        <div class="field-block">
+          <div class="field-label">ASI #</div>
+          <div id="asi-number" class="field-value vendor-editable" contenteditable="true" data-vendor-field="ASINumber"></div>
         </div>
         
-        <div id="loading-state" class="loading-state">
-          <p>Loading contacts...</p>
+      </section>
+
+      <section class="note-panel">
+        <div class="field-label">Note</div>
+        <div id="note" class="note-content vendor-editable" contenteditable="true" data-vendor-field="Note"></div>
+      </section>
+
+      <div id="vendor-search-modal" class="vendor-modal hidden" role="dialog" aria-modal="true" aria-label="Vendor search">
+        <div class="vendor-modal-card">
+          <div class="vendor-modal-header">
+            <h2>Search Vendors</h2>
+            <button id="close-vendor-modal-btn" class="modal-close-btn" title="Close">✕</button>
+          </div>
+          <div class="vendor-modal-body">
+            <input
+              id="vendor-search-input"
+              class="vendor-search-input"
+              type="text"
+              placeholder="Search by vendor name, abbreviation, or ID"
+            />
+            <div class="vendor-search-results-wrap">
+              <table class="vendor-search-table">
+                <thead>
+                  <tr>
+                    <th>Vendor Name</th>
+                    <th>Abbreviation</th>
+                  </tr>
+                </thead>
+                <tbody id="vendor-search-results"></tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
     </div>
+
+    <script>
+      window.__FM_VENDOR_DATA__ = [];
+      window.e = [];
+      window.__FM_VENDOR_DATA__ = window.e;
+    </script>
 
     <script type="module">
       import "./src/index.js";
